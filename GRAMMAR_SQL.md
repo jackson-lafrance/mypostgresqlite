@@ -70,7 +70,7 @@ ORDER BY and LIMIT belong to individual select blocks not to an entire set opera
 Comma FROM lists and JOIN chains cannot be mixed in one FROM clause
 
 ## Differences from what the spec said
-- **Aliases always require AS** 
-- **Aggregate operands are included** The spec doesnt have them but the required `HAVING COUNT(*) > 5` example needs them
+- Aliases always require AS
+- Aggregate operands are included The spec doesnt have them but the required `HAVING COUNT(*) > 5` example needs them
 - Syntax accepts all aggregate function/star combinations. my semantic analyzer is gonna be what rejects combinations like `SUM(*)`
 - Aggregates without GROUP BY are allowed to be in the select list

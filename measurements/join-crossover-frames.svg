@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="390" viewBox="0 0 720 390">
+<rect width="720" height="390" fill="white"/>
+<path d="M70 30V330H690" fill="none" stroke="black"/>
+<text x="330" y="380">Frames B (256-page inputs)</text>
+<text x="5" y="20">Page reads + writes</text>
+<polyline points="79.38,134.29 107.50,294.67 220.00,315.27 670.00,319.69" fill="none" stroke="#b33" stroke-width="2"/>
+<text x="80" y="355" fill="#b33">nested_loop_join</text>
+<circle cx="79.38" cy="134.29" r="3" fill="#b33"/>
+<text x="79.38" y="129.29" font-size="10">34050</text>
+<circle cx="107.50" cy="294.67" r="3" fill="#b33"/>
+<text x="107.50" y="289.67" font-size="10">6146</text>
+<circle cx="220.00" cy="315.27" r="3" fill="#b33"/>
+<text x="220.00" y="310.27" font-size="10">2562</text>
+<circle cx="670.00" cy="319.69" r="3" fill="#b33"/>
+<text x="670.00" y="314.69" font-size="10">1794</text>
+<polyline points="79.38,50.00 107.50,291.94 220.00,309.35 670.00,309.42" fill="none" stroke="#36a" stroke-width="2"/>
+<text x="280" y="355" fill="#36a">sort_merge_join</text>
+<circle cx="79.38" cy="50.00" r="3" fill="#36a"/>
+<text x="79.38" y="45.00" font-size="10">48714</text>
+<circle cx="107.50" cy="291.94" r="3" fill="#36a"/>
+<text x="107.50" y="286.94" font-size="10">6622</text>
+<circle cx="220.00" cy="309.35" r="3" fill="#36a"/>
+<text x="220.00" y="304.35" font-size="10">3592</text>
+<circle cx="670.00" cy="309.42" r="3" fill="#36a"/>
+<text x="670.00" y="304.42" font-size="10">3580</text>
+<polyline points="79.38,202.88 107.50,287.89 220.00,289.06 670.00,306.72" fill="none" stroke="#393" stroke-width="2"/>
+<text x="480" y="355" fill="#393">hash_join</text>
+<circle cx="79.38" cy="202.88" r="3" fill="#393"/>
+<text x="79.38" y="197.88" font-size="10">22116</text>
+<circle cx="107.50" cy="287.89" r="3" fill="#393"/>
+<text x="107.50" y="282.89" font-size="10">7326</text>
+<circle cx="220.00" cy="289.06" r="3" fill="#393"/>
+<text x="220.00" y="284.06" font-size="10">7123</text>
+<circle cx="670.00" cy="306.72" r="3" fill="#393"/>
+<text x="670.00" y="301.72" font-size="10">4050</text>
+<text x="79.38" y="345" font-size="10">4</text>
+<text x="107.50" y="345" font-size="10">16</text>
+<text x="220.00" y="345" font-size="10">64</text>
+<text x="670.00" y="345" font-size="10">256</text>
+</svg>

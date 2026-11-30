@@ -1,0 +1,4176 @@
+{
+  "metadata": {
+    "platform": "Linux-7.2.8-arch1-1-x86_64-with-glibc2.44",
+    "python": "3.14.7",
+    "git_head": "6e22ae2eda6fbc367659c0c80d718c04538905de",
+    "engine_state": "local uncommitted worktree; source SHA-256 recorded below",
+    "source_sha256": {
+      "lib/algebra/src/operators/distinct_operator.cc": "059147ac615eb991492afdcfeae24f87f47a1c5db377ff4aebce3bb76889b135",
+      "lib/algebra/src/operators/except_operator.cc": "8056934492b6b2cb22bb285ff2ece6dfdfaf6ce367823fcef611a88f56b3e673",
+      "lib/algebra/src/operators/filter_operator.cc": "a9639338807c85cec24b4a21ba2bbf23af2a955a930a617bc5e5f5fc1cb6efed",
+      "lib/algebra/src/operators/groupby_operator.cc": "7520e2c0c89bc267f01bdd1eb3ccd2381e71a3c7ea7b370b2d65fe34951c82a2",
+      "lib/algebra/src/operators/hash_distinct_operator.cc": "4931ba47106b08a3e49950717bdb5b6f0419d66e50f1c41313b15e634af42e23",
+      "lib/algebra/src/operators/hash_groupby_operator.cc": "fab1694a46e9cc3cc85ddf9ec42dadf44f98f455a1f5d95bb384c0ac2a554b60",
+      "lib/algebra/src/operators/hash_join_operator.cc": "5f01d038b66da7b5f6138f2bd5ea61bda401d9ae9112fc70d6dad512599a312d",
+      "lib/algebra/src/operators/intersect_operator.cc": "7d04dc7976c650cc774d949db5b78cbddfef3199dd7d5f77ece0a00519cb3bc0",
+      "lib/algebra/src/operators/join_inputs.cc": "b269afd241aecb3bba554ab56dbcc98d112267267da56cfc0c38e6bd6a5bbda2",
+      "lib/algebra/src/operators/join_operator.cc": "62ebec136b6095976be6c20757ee74fc96d4ad3c20332d3cc2377d0eaa5caba5",
+      "lib/algebra/src/operators/limit_operator.cc": "adb3e0bff2273ac21e44c34a6f4cf4c4eb138e638b8978dacdc41542e50c9a66",
+      "lib/algebra/src/operators/projection_operator.cc": "e3e69854f29de6a0398e210a931d5b1e0526e7a4628e77ed73d00941efcb68cd",
+      "lib/algebra/src/operators/sequential_operator.cc": "54ca9a833b8c6e7eb4ec13362216da1e8f43fe410f80b49206da0e2fa6f64ea1",
+      "lib/algebra/src/operators/sort_distinct_operator.cc": "8fcfb9dcbe053f401a5dfb74423c25d864ee9f35c17f5ab6c45c813cd6cad284",
+      "lib/algebra/src/operators/sort_groupby_operator.cc": "b1e37a6a60a4afc81076bbd69251679f14a7e7584ae105458d02e3846c3e2291",
+      "lib/algebra/src/operators/sort_merge_join_operator.cc": "e59fab34b3d1a73853a886223d227daaa57476ad7f38d04abee15525bcfb7025",
+      "lib/algebra/src/operators/sort_operator.cc": "eeded4e8cba0ab98e80bd6af860180fc29311fa5c8ded6b5165aafab2fb8baa4",
+      "lib/algebra/src/operators/unified_operator.cc": "6d06a66784425323484e5a8b977ccda5570a4f4a5871e8832acb52fb964ed783",
+      "lib/algebra/src/operators/union_operator.cc": "25d8a7f91517f01f0ac9adafdfe9ac765b53b0673b42ae14803b693573801e6d",
+      "lib/algebra/src/schema.cc": "704c89e7bbea21c0528c3506c855f770813ae5e65a26dba22b35d6b84415997c",
+      "lib/algebra/src/switcher.cc": "4dbf6f7bb6b4a4add274e577561f79d5099901a72c75d7a5d2ea35e3b9e42b41",
+      "lib/algebra/src/tuple.cc": "91a773dcc55723cbf34857b895013bb07666c82d85a4517a2abdd74eb563a9ff",
+      "lib/optimizer/src/cost_model.cc": "cbab4b0ceeeb78c30298988f5a9727763bcd3515098f3e46c9e897f30deb7e35",
+      "lib/optimizer/src/estimator.cc": "7138041d05f87c8d181790d276a17d6de0905fb6e83b763ea704792026041d83",
+      "lib/optimizer/src/optimizer.cc": "c1c69ac64d912cc2275541acecd9c63f42e7844c63a74dd61b3190e5b8f01a95",
+      "lib/optimizer/src/statistics.cc": "c3b7c1ed39247434bf4a00553901867811f1ca8df6ed4aac6304b41f9925a1bf",
+      "lib/optimizer/src/statistics_collector.cc": "9b9a6020465f261e4e8deda55c78783dec34006c232972a704568fcc9ffcaab1",
+      "lib/query/src/diagnostic.cc": "948cd274af2475d394ae15b3f1f2576b38372dac637425f881ae5753cc88f640",
+      "lib/query/src/executor.cc": "1a12a1a5016bd8cce4ccdde489e54a61d51abdf7ff52e1835e43bc8aab19bfd9",
+      "lib/query/src/lexer.cc": "47ac01dd8aa751b1605b2441c0585ceb82ba4c561578a800f112f560a93ea092",
+      "lib/query/src/parser.cc": "2d21e6d7b9bf911aebd9904e86213ae1395b7f5d3901498b0c6ca89e456acb39",
+      "lib/query/src/semantic_analyzer.cc": "4ee97bb9f80662621d0420a27a88f16ae8662e5c08771bb198b65af2cc3ba048",
+      "lib/query/src/translator.cc": "945a9dcb9eea5a0ef52e588da734faab7ae29bcbbd3adbb6522a51bedb5d9c7f",
+      "lib/storage/src/buffer_pool.cc": "62aae4ebed1f83588439998a65fafb5ffb9ec914dc334cb3e09f8e563386c23a",
+      "lib/storage/src/catalog.cc": "bb36a1b61dccc35651693b57fe5cab2af0182eb206cc31500503e01fdde92a96",
+      "lib/storage/src/disk_manager.cc": "cd28825b33559e6348b600c02911f98009496c08f0ae7fe735f91140940fea0f",
+      "lib/storage/src/heap_file.cc": "f3cf25bcd9b36677beead5ad2b5ad9adfe0ac1ce43ad1f59938de623ef08d497",
+      "lib/storage/src/heap_scan.cc": "3a7f594cbea3f0224481f6e859b3ed0fe3ebead2661f33677e798d036e74a186",
+      "lib/storage/src/help_me_god.cc": "d7fb4ed05ffd70833cd535087b62ca86a8767702a9004b0d905de075fa9675b0",
+      "lib/storage/src/record_view.cc": "a4a6aeb4f43139b87943405f0629fb78b6a1ac7722a185770f2e5f6d487045cf",
+      "lib/storage/src/temp_file.cc": "5f70d0177f955c03ed4906049033b755bcf5715d82edf1bb45ae7e9b7052670e"
+    },
+    "io_method": "fresh execution buffer pool per probe; planning I/O excluded; operating-system cache does not alter disk-manager call counts",
+    "instrumentation": "GNU ld wraps fetch/unpin for peak pin counts; unchanged sort source compiled separately with function-entry counters; no production source edits"
+  },
+  "m1": {
+    "capacity": [
+      {
+        "table": "Ints",
+        "record_bytes": 12,
+        "computed_records_per_page": 255,
+        "measured_full_page_slots": 255,
+        "data_pages": 4,
+        "page_1": {
+          "page_id": 1,
+          "slots": 255,
+          "free_end": 1036,
+          "free_bytes": 8
+        }
+      },
+      {
+        "table": "Short",
+        "record_bytes": 13,
+        "computed_records_per_page": 240,
+        "measured_full_page_slots": 240,
+        "data_pages": 4,
+        "page_1": {
+          "page_id": 1,
+          "slots": 240,
+          "free_end": 976,
+          "free_bytes": 8
+        }
+      },
+      {
+        "table": "Long",
+        "record_bytes": 206,
+        "computed_records_per_page": 19,
+        "measured_full_page_slots": 19,
+        "data_pages": 4,
+        "page_1": {
+          "page_id": 1,
+          "slots": 19,
+          "free_end": 182,
+          "free_bytes": 98
+        }
+      }
+    ],
+    "policies": [
+      {
+        "trace": 1,
+        "policy": "lru",
+        "frames": 4,
+        "status": "blocked",
+        "reason": "Instructor trace file not supplied"
+      },
+      {
+        "trace": 1,
+        "policy": "lru",
+        "frames": 16,
+        "status": "blocked",
+        "reason": "Instructor trace file not supplied"
+      },
+      {
+        "trace": 1,
+        "policy": "lru",
+        "frames": 64,
+        "status": "blocked",
+        "reason": "Instructor trace file not supplied"
+      },
+      {
+        "trace": 1,
+        "policy": "lru",
+        "frames": 256,
+        "status": "blocked",
+        "reason": "Instructor trace file not supplied"
+      },
+      {
+        "trace": 1,
+        "policy": "clock",
+        "frames": 4,
+        "status": "blocked",
+        "reason": "Instructor trace file not supplied"
+      },
+      {
+        "trace": 1,
+        "policy": "clock",
+        "frames": 16,
+        "status": "blocked",
+        "reason": "Instructor trace file not supplied"
+      },
+      {
+        "trace": 1,
+        "policy": "clock",
+        "frames": 64,
+        "status": "blocked",
+        "reason": "Instructor trace file not supplied"
+      },
+      {
+        "trace": 1,
+        "policy": "clock",
+        "frames": 256,
+        "status": "blocked",
+        "reason": "Instructor trace file not supplied"
+      },
+      {
+        "trace": 2,
+        "policy": "lru",
+        "frames": 4,
+        "status": "blocked",
+        "reason": "Instructor trace file not supplied"
+      },
+      {
+        "trace": 2,
+        "policy": "lru",
+        "frames": 16,
+        "status": "blocked",
+        "reason": "Instructor trace file not supplied"
+      },
+      {
+        "trace": 2,
+        "policy": "lru",
+        "frames": 64,
+        "status": "blocked",
+        "reason": "Instructor trace file not supplied"
+      },
+      {
+        "trace": 2,
+        "policy": "lru",
+        "frames": 256,
+        "status": "blocked",
+        "reason": "Instructor trace file not supplied"
+      },
+      {
+        "trace": 2,
+        "policy": "clock",
+        "frames": 4,
+        "status": "blocked",
+        "reason": "Instructor trace file not supplied"
+      },
+      {
+        "trace": 2,
+        "policy": "clock",
+        "frames": 16,
+        "status": "blocked",
+        "reason": "Instructor trace file not supplied"
+      },
+      {
+        "trace": 2,
+        "policy": "clock",
+        "frames": 64,
+        "status": "blocked",
+        "reason": "Instructor trace file not supplied"
+      },
+      {
+        "trace": 2,
+        "policy": "clock",
+        "frames": 256,
+        "status": "blocked",
+        "reason": "Instructor trace file not supplied"
+      },
+      {
+        "trace": 3,
+        "policy": "lru",
+        "frames": 4,
+        "status": "blocked",
+        "reason": "Instructor trace file not supplied"
+      },
+      {
+        "trace": 3,
+        "policy": "lru",
+        "frames": 16,
+        "status": "blocked",
+        "reason": "Instructor trace file not supplied"
+      },
+      {
+        "trace": 3,
+        "policy": "lru",
+        "frames": 64,
+        "status": "blocked",
+        "reason": "Instructor trace file not supplied"
+      },
+      {
+        "trace": 3,
+        "policy": "lru",
+        "frames": 256,
+        "status": "blocked",
+        "reason": "Instructor trace file not supplied"
+      },
+      {
+        "trace": 3,
+        "policy": "clock",
+        "frames": 4,
+        "status": "blocked",
+        "reason": "Instructor trace file not supplied"
+      },
+      {
+        "trace": 3,
+        "policy": "clock",
+        "frames": 16,
+        "status": "blocked",
+        "reason": "Instructor trace file not supplied"
+      },
+      {
+        "trace": 3,
+        "policy": "clock",
+        "frames": 64,
+        "status": "blocked",
+        "reason": "Instructor trace file not supplied"
+      },
+      {
+        "trace": 3,
+        "policy": "clock",
+        "frames": 256,
+        "status": "blocked",
+        "reason": "Instructor trace file not supplied"
+      },
+      {
+        "trace": 4,
+        "policy": "lru",
+        "frames": 4,
+        "status": "blocked",
+        "reason": "Instructor trace file not supplied"
+      },
+      {
+        "trace": 4,
+        "policy": "lru",
+        "frames": 16,
+        "status": "blocked",
+        "reason": "Instructor trace file not supplied"
+      },
+      {
+        "trace": 4,
+        "policy": "lru",
+        "frames": 64,
+        "status": "blocked",
+        "reason": "Instructor trace file not supplied"
+      },
+      {
+        "trace": 4,
+        "policy": "lru",
+        "frames": 256,
+        "status": "blocked",
+        "reason": "Instructor trace file not supplied"
+      },
+      {
+        "trace": 4,
+        "policy": "clock",
+        "frames": 4,
+        "status": "blocked",
+        "reason": "Instructor trace file not supplied"
+      },
+      {
+        "trace": 4,
+        "policy": "clock",
+        "frames": 16,
+        "status": "blocked",
+        "reason": "Instructor trace file not supplied"
+      },
+      {
+        "trace": 4,
+        "policy": "clock",
+        "frames": 64,
+        "status": "blocked",
+        "reason": "Instructor trace file not supplied"
+      },
+      {
+        "trace": 4,
+        "policy": "clock",
+        "frames": 256,
+        "status": "blocked",
+        "reason": "Instructor trace file not supplied"
+      },
+      {
+        "trace": 5,
+        "policy": "lru",
+        "frames": 4,
+        "status": "blocked",
+        "reason": "Instructor trace file not supplied"
+      },
+      {
+        "trace": 5,
+        "policy": "lru",
+        "frames": 16,
+        "status": "blocked",
+        "reason": "Instructor trace file not supplied"
+      },
+      {
+        "trace": 5,
+        "policy": "lru",
+        "frames": 64,
+        "status": "blocked",
+        "reason": "Instructor trace file not supplied"
+      },
+      {
+        "trace": 5,
+        "policy": "lru",
+        "frames": 256,
+        "status": "blocked",
+        "reason": "Instructor trace file not supplied"
+      },
+      {
+        "trace": 5,
+        "policy": "clock",
+        "frames": 4,
+        "status": "blocked",
+        "reason": "Instructor trace file not supplied"
+      },
+      {
+        "trace": 5,
+        "policy": "clock",
+        "frames": 16,
+        "status": "blocked",
+        "reason": "Instructor trace file not supplied"
+      },
+      {
+        "trace": 5,
+        "policy": "clock",
+        "frames": 64,
+        "status": "blocked",
+        "reason": "Instructor trace file not supplied"
+      },
+      {
+        "trace": 5,
+        "policy": "clock",
+        "frames": 256,
+        "status": "blocked",
+        "reason": "Instructor trace file not supplied"
+      }
+    ],
+    "scan_cost": [
+      {
+        "frames": 2,
+        "data_pages": 500,
+        "rows": 9500,
+        "stats": {
+          "evictions": 508,
+          "hits": 16,
+          "misses": 510,
+          "reads": 510,
+          "writes": 0
+        },
+        "identical_on_repeat": true
+      },
+      {
+        "frames": 8,
+        "data_pages": 500,
+        "rows": 9500,
+        "stats": {
+          "evictions": 498,
+          "hits": 20,
+          "misses": 506,
+          "reads": 506,
+          "writes": 0
+        },
+        "identical_on_repeat": true
+      },
+      {
+        "frames": 64,
+        "data_pages": 500,
+        "rows": 9500,
+        "stats": {
+          "evictions": 442,
+          "hits": 20,
+          "misses": 506,
+          "reads": 506,
+          "writes": 0
+        },
+        "identical_on_repeat": true
+      }
+    ],
+    "specified_sequential_pattern": [
+      {
+        "evictions": 736,
+        "frames": 64,
+        "hits": 0,
+        "misses": 800,
+        "policy": "lru",
+        "reads": 800,
+        "writes": 0,
+        "source": "Reconstructed 80-page sequential scan repeated ten times; not an official trace file"
+      },
+      {
+        "evictions": 736,
+        "frames": 64,
+        "hits": 0,
+        "misses": 800,
+        "policy": "clock",
+        "reads": 800,
+        "writes": 0,
+        "source": "Reconstructed 80-page sequential scan repeated ten times; not an official trace file"
+      }
+    ]
+  },
+  "m2": {
+    "joins": [
+      {
+        "disk_reads": 22,
+        "disk_writes": 8,
+        "initial_sort_runs": 0,
+        "materialized_merge_calls": 0,
+        "nodes": [
+          {
+            "comparisons": 5776,
+            "depth": 0,
+            "estimated_rows": 642,
+            "label": "nested_loop_join",
+            "page_reads": 12,
+            "page_writes": 7,
+            "tuples_out": 76
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 76,
+            "label": "seqscan R",
+            "page_reads": 5,
+            "page_writes": 0,
+            "tuples_out": 76
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 76,
+            "label": "seqscan S",
+            "page_reads": 5,
+            "page_writes": 1,
+            "tuples_out": 76
+          }
+        ],
+        "peak_pinned_pages": 4,
+        "remaining_pinned_pages": 0,
+        "totals": {
+          "comparisons": 5776,
+          "page_reads": 22,
+          "page_writes": 8,
+          "tuples_out": 76
+        },
+        "temporary_files_after": 0,
+        "status": "measured",
+        "expected_output_rows": 76,
+        "row_count_matches": true,
+        "algorithm": "nested_loop_join",
+        "left_pages": 4,
+        "right_pages": 4,
+        "left_rows": 76,
+        "right_rows": 76,
+        "frames": 4,
+        "formula_page_io": 12
+      },
+      {
+        "disk_reads": 388,
+        "disk_writes": 146,
+        "initial_sort_runs": 4,
+        "materialized_merge_calls": 2,
+        "nodes": [
+          {
+            "comparisons": 488,
+            "depth": 0,
+            "estimated_rows": 642,
+            "label": "sort_merge_join",
+            "page_reads": 378,
+            "page_writes": 144,
+            "tuples_out": 76
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 76,
+            "label": "seqscan R",
+            "page_reads": 5,
+            "page_writes": 0,
+            "tuples_out": 76
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 76,
+            "label": "seqscan S",
+            "page_reads": 5,
+            "page_writes": 2,
+            "tuples_out": 76
+          }
+        ],
+        "peak_pinned_pages": 4,
+        "remaining_pinned_pages": 0,
+        "totals": {
+          "comparisons": 488,
+          "page_reads": 388,
+          "page_writes": 146,
+          "tuples_out": 76
+        },
+        "temporary_files_after": 0,
+        "status": "measured",
+        "expected_output_rows": 76,
+        "row_count_matches": true,
+        "algorithm": "sort_merge_join",
+        "left_pages": 4,
+        "right_pages": 4,
+        "left_rows": 76,
+        "right_rows": 76,
+        "frames": 4,
+        "formula_page_io": 16
+      },
+      {
+        "disk_reads": 122,
+        "disk_writes": 110,
+        "initial_sort_runs": 0,
+        "materialized_merge_calls": 0,
+        "nodes": [
+          {
+            "comparisons": 1926,
+            "depth": 0,
+            "estimated_rows": 642,
+            "label": "hash_join",
+            "page_reads": 112,
+            "page_writes": 110,
+            "tuples_out": 76
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 76,
+            "label": "seqscan R",
+            "page_reads": 5,
+            "page_writes": 0,
+            "tuples_out": 76
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 76,
+            "label": "seqscan S",
+            "page_reads": 5,
+            "page_writes": 0,
+            "tuples_out": 76
+          }
+        ],
+        "peak_pinned_pages": 4,
+        "remaining_pinned_pages": 0,
+        "totals": {
+          "comparisons": 1926,
+          "page_reads": 122,
+          "page_writes": 110,
+          "tuples_out": 76
+        },
+        "temporary_files_after": 0,
+        "status": "measured",
+        "expected_output_rows": 76,
+        "row_count_matches": true,
+        "algorithm": "hash_join",
+        "left_pages": 4,
+        "right_pages": 4,
+        "left_rows": 76,
+        "right_rows": 76,
+        "frames": 4,
+        "formula_page_io": 24
+      },
+      {
+        "disk_reads": 10,
+        "disk_writes": 0,
+        "initial_sort_runs": 0,
+        "materialized_merge_calls": 0,
+        "nodes": [
+          {
+            "comparisons": 5776,
+            "depth": 0,
+            "estimated_rows": 642,
+            "label": "nested_loop_join",
+            "page_reads": 0,
+            "page_writes": 0,
+            "tuples_out": 76
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 76,
+            "label": "seqscan R",
+            "page_reads": 5,
+            "page_writes": 0,
+            "tuples_out": 76
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 76,
+            "label": "seqscan S",
+            "page_reads": 5,
+            "page_writes": 0,
+            "tuples_out": 76
+          }
+        ],
+        "peak_pinned_pages": 6,
+        "remaining_pinned_pages": 0,
+        "totals": {
+          "comparisons": 5776,
+          "page_reads": 10,
+          "page_writes": 0,
+          "tuples_out": 76
+        },
+        "temporary_files_after": 0,
+        "status": "measured",
+        "expected_output_rows": 76,
+        "row_count_matches": true,
+        "algorithm": "nested_loop_join",
+        "left_pages": 4,
+        "right_pages": 4,
+        "left_rows": 76,
+        "right_rows": 76,
+        "frames": 16,
+        "formula_page_io": 8
+      },
+      {
+        "disk_reads": 12,
+        "disk_writes": 2,
+        "initial_sort_runs": 2,
+        "materialized_merge_calls": 0,
+        "nodes": [
+          {
+            "comparisons": 376,
+            "depth": 0,
+            "estimated_rows": 642,
+            "label": "sort_merge_join",
+            "page_reads": 2,
+            "page_writes": 2,
+            "tuples_out": 76
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 76,
+            "label": "seqscan R",
+            "page_reads": 5,
+            "page_writes": 0,
+            "tuples_out": 76
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 76,
+            "label": "seqscan S",
+            "page_reads": 5,
+            "page_writes": 0,
+            "tuples_out": 76
+          }
+        ],
+        "peak_pinned_pages": 3,
+        "remaining_pinned_pages": 0,
+        "totals": {
+          "comparisons": 376,
+          "page_reads": 12,
+          "page_writes": 2,
+          "tuples_out": 76
+        },
+        "temporary_files_after": 0,
+        "status": "measured",
+        "expected_output_rows": 76,
+        "row_count_matches": true,
+        "algorithm": "sort_merge_join",
+        "left_pages": 4,
+        "right_pages": 4,
+        "left_rows": 76,
+        "right_rows": 76,
+        "frames": 16,
+        "formula_page_io": 16
+      },
+      {
+        "disk_reads": 45,
+        "disk_writes": 35,
+        "initial_sort_runs": 0,
+        "materialized_merge_calls": 0,
+        "nodes": [
+          {
+            "comparisons": 76,
+            "depth": 0,
+            "estimated_rows": 642,
+            "label": "hash_join",
+            "page_reads": 35,
+            "page_writes": 33,
+            "tuples_out": 76
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 76,
+            "label": "seqscan R",
+            "page_reads": 5,
+            "page_writes": 1,
+            "tuples_out": 76
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 76,
+            "label": "seqscan S",
+            "page_reads": 5,
+            "page_writes": 1,
+            "tuples_out": 76
+          }
+        ],
+        "peak_pinned_pages": 4,
+        "remaining_pinned_pages": 0,
+        "totals": {
+          "comparisons": 76,
+          "page_reads": 45,
+          "page_writes": 35,
+          "tuples_out": 76
+        },
+        "temporary_files_after": 0,
+        "status": "measured",
+        "expected_output_rows": 76,
+        "row_count_matches": true,
+        "algorithm": "hash_join",
+        "left_pages": 4,
+        "right_pages": 4,
+        "left_rows": 76,
+        "right_rows": 76,
+        "frames": 16,
+        "formula_page_io": 24
+      },
+      {
+        "disk_reads": 10,
+        "disk_writes": 0,
+        "initial_sort_runs": 0,
+        "materialized_merge_calls": 0,
+        "nodes": [
+          {
+            "comparisons": 5776,
+            "depth": 0,
+            "estimated_rows": 642,
+            "label": "nested_loop_join",
+            "page_reads": 0,
+            "page_writes": 0,
+            "tuples_out": 76
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 76,
+            "label": "seqscan R",
+            "page_reads": 5,
+            "page_writes": 0,
+            "tuples_out": 76
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 76,
+            "label": "seqscan S",
+            "page_reads": 5,
+            "page_writes": 0,
+            "tuples_out": 76
+          }
+        ],
+        "peak_pinned_pages": 6,
+        "remaining_pinned_pages": 0,
+        "totals": {
+          "comparisons": 5776,
+          "page_reads": 10,
+          "page_writes": 0,
+          "tuples_out": 76
+        },
+        "temporary_files_after": 0,
+        "status": "measured",
+        "expected_output_rows": 76,
+        "row_count_matches": true,
+        "algorithm": "nested_loop_join",
+        "left_pages": 4,
+        "right_pages": 4,
+        "left_rows": 76,
+        "right_rows": 76,
+        "frames": 64,
+        "formula_page_io": 8
+      },
+      {
+        "disk_reads": 10,
+        "disk_writes": 0,
+        "initial_sort_runs": 2,
+        "materialized_merge_calls": 0,
+        "nodes": [
+          {
+            "comparisons": 376,
+            "depth": 0,
+            "estimated_rows": 642,
+            "label": "sort_merge_join",
+            "page_reads": 0,
+            "page_writes": 0,
+            "tuples_out": 76
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 76,
+            "label": "seqscan R",
+            "page_reads": 5,
+            "page_writes": 0,
+            "tuples_out": 76
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 76,
+            "label": "seqscan S",
+            "page_reads": 5,
+            "page_writes": 0,
+            "tuples_out": 76
+          }
+        ],
+        "peak_pinned_pages": 3,
+        "remaining_pinned_pages": 0,
+        "totals": {
+          "comparisons": 376,
+          "page_reads": 10,
+          "page_writes": 0,
+          "tuples_out": 76
+        },
+        "temporary_files_after": 0,
+        "status": "measured",
+        "expected_output_rows": 76,
+        "row_count_matches": true,
+        "algorithm": "sort_merge_join",
+        "left_pages": 4,
+        "right_pages": 4,
+        "left_rows": 76,
+        "right_rows": 76,
+        "frames": 64,
+        "formula_page_io": 16
+      },
+      {
+        "disk_reads": 64,
+        "disk_writes": 54,
+        "initial_sort_runs": 0,
+        "materialized_merge_calls": 0,
+        "nodes": [
+          {
+            "comparisons": 76,
+            "depth": 0,
+            "estimated_rows": 642,
+            "label": "hash_join",
+            "page_reads": 54,
+            "page_writes": 51,
+            "tuples_out": 76
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 76,
+            "label": "seqscan R",
+            "page_reads": 5,
+            "page_writes": 0,
+            "tuples_out": 76
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 76,
+            "label": "seqscan S",
+            "page_reads": 5,
+            "page_writes": 3,
+            "tuples_out": 76
+          }
+        ],
+        "peak_pinned_pages": 4,
+        "remaining_pinned_pages": 0,
+        "totals": {
+          "comparisons": 76,
+          "page_reads": 64,
+          "page_writes": 54,
+          "tuples_out": 76
+        },
+        "temporary_files_after": 0,
+        "status": "measured",
+        "expected_output_rows": 76,
+        "row_count_matches": true,
+        "algorithm": "hash_join",
+        "left_pages": 4,
+        "right_pages": 4,
+        "left_rows": 76,
+        "right_rows": 76,
+        "frames": 64,
+        "formula_page_io": 24
+      },
+      {
+        "disk_reads": 10,
+        "disk_writes": 0,
+        "initial_sort_runs": 0,
+        "materialized_merge_calls": 0,
+        "nodes": [
+          {
+            "comparisons": 5776,
+            "depth": 0,
+            "estimated_rows": 642,
+            "label": "nested_loop_join",
+            "page_reads": 0,
+            "page_writes": 0,
+            "tuples_out": 76
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 76,
+            "label": "seqscan R",
+            "page_reads": 5,
+            "page_writes": 0,
+            "tuples_out": 76
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 76,
+            "label": "seqscan S",
+            "page_reads": 5,
+            "page_writes": 0,
+            "tuples_out": 76
+          }
+        ],
+        "peak_pinned_pages": 6,
+        "remaining_pinned_pages": 0,
+        "totals": {
+          "comparisons": 5776,
+          "page_reads": 10,
+          "page_writes": 0,
+          "tuples_out": 76
+        },
+        "temporary_files_after": 0,
+        "status": "measured",
+        "expected_output_rows": 76,
+        "row_count_matches": true,
+        "algorithm": "nested_loop_join",
+        "left_pages": 4,
+        "right_pages": 4,
+        "left_rows": 76,
+        "right_rows": 76,
+        "frames": 256,
+        "formula_page_io": 8
+      },
+      {
+        "disk_reads": 10,
+        "disk_writes": 0,
+        "initial_sort_runs": 2,
+        "materialized_merge_calls": 0,
+        "nodes": [
+          {
+            "comparisons": 376,
+            "depth": 0,
+            "estimated_rows": 642,
+            "label": "sort_merge_join",
+            "page_reads": 0,
+            "page_writes": 0,
+            "tuples_out": 76
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 76,
+            "label": "seqscan R",
+            "page_reads": 5,
+            "page_writes": 0,
+            "tuples_out": 76
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 76,
+            "label": "seqscan S",
+            "page_reads": 5,
+            "page_writes": 0,
+            "tuples_out": 76
+          }
+        ],
+        "peak_pinned_pages": 3,
+        "remaining_pinned_pages": 0,
+        "totals": {
+          "comparisons": 376,
+          "page_reads": 10,
+          "page_writes": 0,
+          "tuples_out": 76
+        },
+        "temporary_files_after": 0,
+        "status": "measured",
+        "expected_output_rows": 76,
+        "row_count_matches": true,
+        "algorithm": "sort_merge_join",
+        "left_pages": 4,
+        "right_pages": 4,
+        "left_rows": 76,
+        "right_rows": 76,
+        "frames": 256,
+        "formula_page_io": 16
+      },
+      {
+        "disk_reads": 10,
+        "disk_writes": 0,
+        "initial_sort_runs": 0,
+        "materialized_merge_calls": 0,
+        "nodes": [
+          {
+            "comparisons": 76,
+            "depth": 0,
+            "estimated_rows": 642,
+            "label": "hash_join",
+            "page_reads": 0,
+            "page_writes": 0,
+            "tuples_out": 76
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 76,
+            "label": "seqscan R",
+            "page_reads": 5,
+            "page_writes": 0,
+            "tuples_out": 76
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 76,
+            "label": "seqscan S",
+            "page_reads": 5,
+            "page_writes": 0,
+            "tuples_out": 76
+          }
+        ],
+        "peak_pinned_pages": 4,
+        "remaining_pinned_pages": 0,
+        "totals": {
+          "comparisons": 76,
+          "page_reads": 10,
+          "page_writes": 0,
+          "tuples_out": 76
+        },
+        "temporary_files_after": 0,
+        "status": "measured",
+        "expected_output_rows": 76,
+        "row_count_matches": true,
+        "algorithm": "hash_join",
+        "left_pages": 4,
+        "right_pages": 4,
+        "left_rows": 76,
+        "right_rows": 76,
+        "frames": 256,
+        "formula_page_io": 24
+      },
+      {
+        "disk_reads": 2242,
+        "disk_writes": 128,
+        "initial_sort_runs": 0,
+        "materialized_merge_calls": 0,
+        "nodes": [
+          {
+            "comparisons": 1478656,
+            "depth": 0,
+            "estimated_rows": 42248,
+            "label": "nested_loop_join",
+            "page_reads": 2112,
+            "page_writes": 127,
+            "tuples_out": 1216
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 1216,
+            "label": "seqscan R",
+            "page_reads": 65,
+            "page_writes": 0,
+            "tuples_out": 1216
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 1216,
+            "label": "seqscan S",
+            "page_reads": 65,
+            "page_writes": 1,
+            "tuples_out": 1216
+          }
+        ],
+        "peak_pinned_pages": 4,
+        "remaining_pinned_pages": 0,
+        "totals": {
+          "comparisons": 1478656,
+          "page_reads": 2242,
+          "page_writes": 128,
+          "tuples_out": 1216
+        },
+        "temporary_files_after": 0,
+        "status": "measured",
+        "expected_output_rows": 1216,
+        "row_count_matches": true,
+        "algorithm": "nested_loop_join",
+        "left_pages": 64,
+        "right_pages": 64,
+        "left_rows": 1216,
+        "right_rows": 1216,
+        "frames": 4,
+        "formula_page_io": 2112
+      },
+      {
+        "disk_reads": 8324,
+        "disk_writes": 3242,
+        "initial_sort_runs": 44,
+        "materialized_merge_calls": 22,
+        "nodes": [
+          {
+            "comparisons": 13900,
+            "depth": 0,
+            "estimated_rows": 42248,
+            "label": "sort_merge_join",
+            "page_reads": 8194,
+            "page_writes": 3240,
+            "tuples_out": 1216
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 1216,
+            "label": "seqscan R",
+            "page_reads": 65,
+            "page_writes": 0,
+            "tuples_out": 1216
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 1216,
+            "label": "seqscan S",
+            "page_reads": 65,
+            "page_writes": 2,
+            "tuples_out": 1216
+          }
+        ],
+        "peak_pinned_pages": 4,
+        "remaining_pinned_pages": 0,
+        "totals": {
+          "comparisons": 13900,
+          "page_reads": 8324,
+          "page_writes": 3242,
+          "tuples_out": 1216
+        },
+        "temporary_files_after": 0,
+        "status": "measured",
+        "expected_output_rows": 1216,
+        "row_count_matches": true,
+        "algorithm": "sort_merge_join",
+        "left_pages": 64,
+        "right_pages": 64,
+        "left_rows": 1216,
+        "right_rows": 1216,
+        "frames": 4,
+        "formula_page_io": 1024
+      },
+      {
+        "disk_reads": 2486,
+        "disk_writes": 1616,
+        "initial_sort_runs": 0,
+        "materialized_merge_calls": 0,
+        "nodes": [
+          {
+            "comparisons": 492896,
+            "depth": 0,
+            "estimated_rows": 42248,
+            "label": "hash_join",
+            "page_reads": 2356,
+            "page_writes": 1616,
+            "tuples_out": 1216
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 1216,
+            "label": "seqscan R",
+            "page_reads": 65,
+            "page_writes": 0,
+            "tuples_out": 1216
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 1216,
+            "label": "seqscan S",
+            "page_reads": 65,
+            "page_writes": 0,
+            "tuples_out": 1216
+          }
+        ],
+        "peak_pinned_pages": 4,
+        "remaining_pinned_pages": 0,
+        "totals": {
+          "comparisons": 492896,
+          "page_reads": 2486,
+          "page_writes": 1616,
+          "tuples_out": 1216
+        },
+        "temporary_files_after": 0,
+        "status": "measured",
+        "expected_output_rows": 1216,
+        "row_count_matches": true,
+        "algorithm": "hash_join",
+        "left_pages": 64,
+        "right_pages": 64,
+        "left_rows": 1216,
+        "right_rows": 1216,
+        "frames": 4,
+        "formula_page_io": 384
+      },
+      {
+        "disk_reads": 514,
+        "disk_writes": 128,
+        "initial_sort_runs": 0,
+        "materialized_merge_calls": 0,
+        "nodes": [
+          {
+            "comparisons": 1478656,
+            "depth": 0,
+            "estimated_rows": 42248,
+            "label": "nested_loop_join",
+            "page_reads": 384,
+            "page_writes": 127,
+            "tuples_out": 1216
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 1216,
+            "label": "seqscan R",
+            "page_reads": 65,
+            "page_writes": 0,
+            "tuples_out": 1216
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 1216,
+            "label": "seqscan S",
+            "page_reads": 65,
+            "page_writes": 1,
+            "tuples_out": 1216
+          }
+        ],
+        "peak_pinned_pages": 16,
+        "remaining_pinned_pages": 0,
+        "totals": {
+          "comparisons": 1478656,
+          "page_reads": 514,
+          "page_writes": 128,
+          "tuples_out": 1216
+        },
+        "temporary_files_after": 0,
+        "status": "measured",
+        "expected_output_rows": 1216,
+        "row_count_matches": true,
+        "algorithm": "nested_loop_join",
+        "left_pages": 64,
+        "right_pages": 64,
+        "left_rows": 1216,
+        "right_rows": 1216,
+        "frames": 16,
+        "formula_page_io": 384
+      },
+      {
+        "disk_reads": 850,
+        "disk_writes": 504,
+        "initial_sort_runs": 10,
+        "materialized_merge_calls": 2,
+        "nodes": [
+          {
+            "comparisons": 11768,
+            "depth": 0,
+            "estimated_rows": 42248,
+            "label": "sort_merge_join",
+            "page_reads": 720,
+            "page_writes": 396,
+            "tuples_out": 1216
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 1216,
+            "label": "seqscan R",
+            "page_reads": 65,
+            "page_writes": 52,
+            "tuples_out": 1216
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 1216,
+            "label": "seqscan S",
+            "page_reads": 65,
+            "page_writes": 56,
+            "tuples_out": 1216
+          }
+        ],
+        "peak_pinned_pages": 6,
+        "remaining_pinned_pages": 0,
+        "totals": {
+          "comparisons": 11768,
+          "page_reads": 850,
+          "page_writes": 504,
+          "tuples_out": 1216
+        },
+        "temporary_files_after": 0,
+        "status": "measured",
+        "expected_output_rows": 1216,
+        "row_count_matches": true,
+        "algorithm": "sort_merge_join",
+        "left_pages": 64,
+        "right_pages": 64,
+        "left_rows": 1216,
+        "right_rows": 1216,
+        "frames": 16,
+        "formula_page_io": 512
+      },
+      {
+        "disk_reads": 820,
+        "disk_writes": 642,
+        "initial_sort_runs": 0,
+        "materialized_merge_calls": 0,
+        "nodes": [
+          {
+            "comparisons": 1370,
+            "depth": 0,
+            "estimated_rows": 42248,
+            "label": "hash_join",
+            "page_reads": 690,
+            "page_writes": 596,
+            "tuples_out": 1216
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 1216,
+            "label": "seqscan R",
+            "page_reads": 65,
+            "page_writes": 23,
+            "tuples_out": 1216
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 1216,
+            "label": "seqscan S",
+            "page_reads": 65,
+            "page_writes": 23,
+            "tuples_out": 1216
+          }
+        ],
+        "peak_pinned_pages": 8,
+        "remaining_pinned_pages": 0,
+        "totals": {
+          "comparisons": 1370,
+          "page_reads": 820,
+          "page_writes": 642,
+          "tuples_out": 1216
+        },
+        "temporary_files_after": 0,
+        "status": "measured",
+        "expected_output_rows": 1216,
+        "row_count_matches": true,
+        "algorithm": "hash_join",
+        "left_pages": 64,
+        "right_pages": 64,
+        "left_rows": 1216,
+        "right_rows": 1216,
+        "frames": 16,
+        "formula_page_io": 384
+      },
+      {
+        "disk_reads": 322,
+        "disk_writes": 128,
+        "initial_sort_runs": 0,
+        "materialized_merge_calls": 0,
+        "nodes": [
+          {
+            "comparisons": 1478656,
+            "depth": 0,
+            "estimated_rows": 42248,
+            "label": "nested_loop_join",
+            "page_reads": 192,
+            "page_writes": 127,
+            "tuples_out": 1216
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 1216,
+            "label": "seqscan R",
+            "page_reads": 65,
+            "page_writes": 0,
+            "tuples_out": 1216
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 1216,
+            "label": "seqscan S",
+            "page_reads": 65,
+            "page_writes": 1,
+            "tuples_out": 1216
+          }
+        ],
+        "peak_pinned_pages": 64,
+        "remaining_pinned_pages": 0,
+        "totals": {
+          "comparisons": 1478656,
+          "page_reads": 322,
+          "page_writes": 128,
+          "tuples_out": 1216
+        },
+        "temporary_files_after": 0,
+        "status": "measured",
+        "expected_output_rows": 1216,
+        "row_count_matches": true,
+        "algorithm": "nested_loop_join",
+        "left_pages": 64,
+        "right_pages": 64,
+        "left_rows": 1216,
+        "right_rows": 1216,
+        "frames": 64,
+        "formula_page_io": 192
+      },
+      {
+        "disk_reads": 514,
+        "disk_writes": 388,
+        "initial_sort_runs": 6,
+        "materialized_merge_calls": 2,
+        "nodes": [
+          {
+            "comparisons": 9144,
+            "depth": 0,
+            "estimated_rows": 42248,
+            "label": "sort_merge_join",
+            "page_reads": 384,
+            "page_writes": 334,
+            "tuples_out": 1216
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 1216,
+            "label": "seqscan R",
+            "page_reads": 65,
+            "page_writes": 21,
+            "tuples_out": 1216
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 1216,
+            "label": "seqscan S",
+            "page_reads": 65,
+            "page_writes": 33,
+            "tuples_out": 1216
+          }
+        ],
+        "peak_pinned_pages": 4,
+        "remaining_pinned_pages": 0,
+        "totals": {
+          "comparisons": 9144,
+          "page_reads": 514,
+          "page_writes": 388,
+          "tuples_out": 1216
+        },
+        "temporary_files_after": 0,
+        "status": "measured",
+        "expected_output_rows": 1216,
+        "row_count_matches": true,
+        "algorithm": "sort_merge_join",
+        "left_pages": 64,
+        "right_pages": 64,
+        "left_rows": 1216,
+        "right_rows": 1216,
+        "frames": 64,
+        "formula_page_io": 256
+      },
+      {
+        "disk_reads": 862,
+        "disk_writes": 726,
+        "initial_sort_runs": 0,
+        "materialized_merge_calls": 0,
+        "nodes": [
+          {
+            "comparisons": 1216,
+            "depth": 0,
+            "estimated_rows": 42248,
+            "label": "hash_join",
+            "page_reads": 732,
+            "page_writes": 609,
+            "tuples_out": 1216
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 1216,
+            "label": "seqscan R",
+            "page_reads": 65,
+            "page_writes": 56,
+            "tuples_out": 1216
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 1216,
+            "label": "seqscan S",
+            "page_reads": 65,
+            "page_writes": 61,
+            "tuples_out": 1216
+          }
+        ],
+        "peak_pinned_pages": 5,
+        "remaining_pinned_pages": 0,
+        "totals": {
+          "comparisons": 1216,
+          "page_reads": 862,
+          "page_writes": 726,
+          "tuples_out": 1216
+        },
+        "temporary_files_after": 0,
+        "status": "measured",
+        "expected_output_rows": 1216,
+        "row_count_matches": true,
+        "algorithm": "hash_join",
+        "left_pages": 64,
+        "right_pages": 64,
+        "left_rows": 1216,
+        "right_rows": 1216,
+        "frames": 64,
+        "formula_page_io": 384
+      },
+      {
+        "disk_reads": 130,
+        "disk_writes": 0,
+        "initial_sort_runs": 0,
+        "materialized_merge_calls": 0,
+        "nodes": [
+          {
+            "comparisons": 1478656,
+            "depth": 0,
+            "estimated_rows": 42248,
+            "label": "nested_loop_join",
+            "page_reads": 0,
+            "page_writes": 0,
+            "tuples_out": 1216
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 1216,
+            "label": "seqscan R",
+            "page_reads": 65,
+            "page_writes": 0,
+            "tuples_out": 1216
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 1216,
+            "label": "seqscan S",
+            "page_reads": 65,
+            "page_writes": 0,
+            "tuples_out": 1216
+          }
+        ],
+        "peak_pinned_pages": 66,
+        "remaining_pinned_pages": 0,
+        "totals": {
+          "comparisons": 1478656,
+          "page_reads": 130,
+          "page_writes": 0,
+          "tuples_out": 1216
+        },
+        "temporary_files_after": 0,
+        "status": "measured",
+        "expected_output_rows": 1216,
+        "row_count_matches": true,
+        "algorithm": "nested_loop_join",
+        "left_pages": 64,
+        "right_pages": 64,
+        "left_rows": 1216,
+        "right_rows": 1216,
+        "frames": 256,
+        "formula_page_io": 128
+      },
+      {
+        "disk_reads": 132,
+        "disk_writes": 2,
+        "initial_sort_runs": 6,
+        "materialized_merge_calls": 2,
+        "nodes": [
+          {
+            "comparisons": 9144,
+            "depth": 0,
+            "estimated_rows": 42248,
+            "label": "sort_merge_join",
+            "page_reads": 2,
+            "page_writes": 2,
+            "tuples_out": 1216
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 1216,
+            "label": "seqscan R",
+            "page_reads": 65,
+            "page_writes": 0,
+            "tuples_out": 1216
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 1216,
+            "label": "seqscan S",
+            "page_reads": 65,
+            "page_writes": 0,
+            "tuples_out": 1216
+          }
+        ],
+        "peak_pinned_pages": 4,
+        "remaining_pinned_pages": 0,
+        "totals": {
+          "comparisons": 9144,
+          "page_reads": 132,
+          "page_writes": 2,
+          "tuples_out": 1216
+        },
+        "temporary_files_after": 0,
+        "status": "measured",
+        "expected_output_rows": 1216,
+        "row_count_matches": true,
+        "algorithm": "sort_merge_join",
+        "left_pages": 64,
+        "right_pages": 64,
+        "left_rows": 1216,
+        "right_rows": 1216,
+        "frames": 256,
+        "formula_page_io": 256
+      },
+      {
+        "disk_reads": 460,
+        "disk_writes": 330,
+        "initial_sort_runs": 0,
+        "materialized_merge_calls": 0,
+        "nodes": [
+          {
+            "comparisons": 1216,
+            "depth": 0,
+            "estimated_rows": 42248,
+            "label": "hash_join",
+            "page_reads": 330,
+            "page_writes": 251,
+            "tuples_out": 1216
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 1216,
+            "label": "seqscan R",
+            "page_reads": 65,
+            "page_writes": 25,
+            "tuples_out": 1216
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 1216,
+            "label": "seqscan S",
+            "page_reads": 65,
+            "page_writes": 54,
+            "tuples_out": 1216
+          }
+        ],
+        "peak_pinned_pages": 4,
+        "remaining_pinned_pages": 0,
+        "totals": {
+          "comparisons": 1216,
+          "page_reads": 460,
+          "page_writes": 330,
+          "tuples_out": 1216
+        },
+        "temporary_files_after": 0,
+        "status": "measured",
+        "expected_output_rows": 1216,
+        "row_count_matches": true,
+        "algorithm": "hash_join",
+        "left_pages": 64,
+        "right_pages": 64,
+        "left_rows": 1216,
+        "right_rows": 1216,
+        "frames": 256,
+        "formula_page_io": 384
+      },
+      {
+        "disk_reads": 33538,
+        "disk_writes": 512,
+        "initial_sort_runs": 0,
+        "materialized_merge_calls": 0,
+        "nodes": [
+          {
+            "comparisons": 23658496,
+            "depth": 0,
+            "estimated_rows": 337979,
+            "label": "nested_loop_join",
+            "page_reads": 33024,
+            "page_writes": 511,
+            "tuples_out": 4864
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 4864,
+            "label": "seqscan R",
+            "page_reads": 257,
+            "page_writes": 0,
+            "tuples_out": 4864
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 4864,
+            "label": "seqscan S",
+            "page_reads": 257,
+            "page_writes": 1,
+            "tuples_out": 4864
+          }
+        ],
+        "peak_pinned_pages": 4,
+        "remaining_pinned_pages": 0,
+        "totals": {
+          "comparisons": 23658496,
+          "page_reads": 33538,
+          "page_writes": 512,
+          "tuples_out": 4864
+        },
+        "temporary_files_after": 0,
+        "status": "measured",
+        "expected_output_rows": 4864,
+        "row_count_matches": true,
+        "algorithm": "nested_loop_join",
+        "left_pages": 256,
+        "right_pages": 256,
+        "left_rows": 4864,
+        "right_rows": 4864,
+        "frames": 4,
+        "formula_page_io": 33024
+      },
+      {
+        "disk_reads": 34642,
+        "disk_writes": 14072,
+        "initial_sort_runs": 172,
+        "materialized_merge_calls": 88,
+        "nodes": [
+          {
+            "comparisons": 71114,
+            "depth": 0,
+            "estimated_rows": 337979,
+            "label": "sort_merge_join",
+            "page_reads": 34128,
+            "page_writes": 14070,
+            "tuples_out": 4864
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 4864,
+            "label": "seqscan R",
+            "page_reads": 257,
+            "page_writes": 0,
+            "tuples_out": 4864
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 4864,
+            "label": "seqscan S",
+            "page_reads": 257,
+            "page_writes": 2,
+            "tuples_out": 4864
+          }
+        ],
+        "peak_pinned_pages": 4,
+        "remaining_pinned_pages": 0,
+        "totals": {
+          "comparisons": 71114,
+          "page_reads": 34642,
+          "page_writes": 14072,
+          "tuples_out": 4864
+        },
+        "temporary_files_after": 0,
+        "status": "measured",
+        "expected_output_rows": 4864,
+        "row_count_matches": true,
+        "algorithm": "sort_merge_join",
+        "left_pages": 256,
+        "right_pages": 256,
+        "left_rows": 4864,
+        "right_rows": 4864,
+        "frames": 4,
+        "formula_page_io": 5120
+      },
+      {
+        "disk_reads": 16836,
+        "disk_writes": 5280,
+        "initial_sort_runs": 0,
+        "materialized_merge_calls": 0,
+        "nodes": [
+          {
+            "comparisons": 7886330,
+            "depth": 0,
+            "estimated_rows": 337979,
+            "label": "hash_join",
+            "page_reads": 16322,
+            "page_writes": 5280,
+            "tuples_out": 4864
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 4864,
+            "label": "seqscan R",
+            "page_reads": 257,
+            "page_writes": 0,
+            "tuples_out": 4864
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 4864,
+            "label": "seqscan S",
+            "page_reads": 257,
+            "page_writes": 0,
+            "tuples_out": 4864
+          }
+        ],
+        "peak_pinned_pages": 4,
+        "remaining_pinned_pages": 0,
+        "totals": {
+          "comparisons": 7886330,
+          "page_reads": 16836,
+          "page_writes": 5280,
+          "tuples_out": 4864
+        },
+        "temporary_files_after": 0,
+        "status": "measured",
+        "expected_output_rows": 4864,
+        "row_count_matches": true,
+        "algorithm": "hash_join",
+        "left_pages": 256,
+        "right_pages": 256,
+        "left_rows": 4864,
+        "right_rows": 4864,
+        "frames": 4,
+        "formula_page_io": 1536
+      },
+      {
+        "disk_reads": 5634,
+        "disk_writes": 512,
+        "initial_sort_runs": 0,
+        "materialized_merge_calls": 0,
+        "nodes": [
+          {
+            "comparisons": 23658496,
+            "depth": 0,
+            "estimated_rows": 337979,
+            "label": "nested_loop_join",
+            "page_reads": 5120,
+            "page_writes": 511,
+            "tuples_out": 4864
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 4864,
+            "label": "seqscan R",
+            "page_reads": 257,
+            "page_writes": 0,
+            "tuples_out": 4864
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 4864,
+            "label": "seqscan S",
+            "page_reads": 257,
+            "page_writes": 1,
+            "tuples_out": 4864
+          }
+        ],
+        "peak_pinned_pages": 16,
+        "remaining_pinned_pages": 0,
+        "totals": {
+          "comparisons": 23658496,
+          "page_reads": 5634,
+          "page_writes": 512,
+          "tuples_out": 4864
+        },
+        "temporary_files_after": 0,
+        "status": "measured",
+        "expected_output_rows": 4864,
+        "row_count_matches": true,
+        "algorithm": "nested_loop_join",
+        "left_pages": 256,
+        "right_pages": 256,
+        "left_rows": 4864,
+        "right_rows": 4864,
+        "frames": 16,
+        "formula_page_io": 5120
+      },
+      {
+        "disk_reads": 4064,
+        "disk_writes": 2558,
+        "initial_sort_runs": 36,
+        "materialized_merge_calls": 6,
+        "nodes": [
+          {
+            "comparisons": 94392,
+            "depth": 0,
+            "estimated_rows": 337979,
+            "label": "sort_merge_join",
+            "page_reads": 3550,
+            "page_writes": 2090,
+            "tuples_out": 4864
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 4864,
+            "label": "seqscan R",
+            "page_reads": 257,
+            "page_writes": 232,
+            "tuples_out": 4864
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 4864,
+            "label": "seqscan S",
+            "page_reads": 257,
+            "page_writes": 236,
+            "tuples_out": 4864
+          }
+        ],
+        "peak_pinned_pages": 16,
+        "remaining_pinned_pages": 0,
+        "totals": {
+          "comparisons": 94392,
+          "page_reads": 4064,
+          "page_writes": 2558,
+          "tuples_out": 4864
+        },
+        "temporary_files_after": 0,
+        "status": "measured",
+        "expected_output_rows": 4864,
+        "row_count_matches": true,
+        "algorithm": "sort_merge_join",
+        "left_pages": 256,
+        "right_pages": 256,
+        "left_rows": 4864,
+        "right_rows": 4864,
+        "frames": 16,
+        "formula_page_io": 3072
+      },
+      {
+        "disk_reads": 4132,
+        "disk_writes": 3194,
+        "initial_sort_runs": 0,
+        "materialized_merge_calls": 0,
+        "nodes": [
+          {
+            "comparisons": 1577566,
+            "depth": 0,
+            "estimated_rows": 337979,
+            "label": "hash_join",
+            "page_reads": 3618,
+            "page_writes": 2996,
+            "tuples_out": 4864
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 4864,
+            "label": "seqscan R",
+            "page_reads": 257,
+            "page_writes": 99,
+            "tuples_out": 4864
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 4864,
+            "label": "seqscan S",
+            "page_reads": 257,
+            "page_writes": 99,
+            "tuples_out": 4864
+          }
+        ],
+        "peak_pinned_pages": 16,
+        "remaining_pinned_pages": 0,
+        "totals": {
+          "comparisons": 1577566,
+          "page_reads": 4132,
+          "page_writes": 3194,
+          "tuples_out": 4864
+        },
+        "temporary_files_after": 0,
+        "status": "measured",
+        "expected_output_rows": 4864,
+        "row_count_matches": true,
+        "algorithm": "hash_join",
+        "left_pages": 256,
+        "right_pages": 256,
+        "left_rows": 4864,
+        "right_rows": 4864,
+        "frames": 16,
+        "formula_page_io": 1536
+      },
+      {
+        "disk_reads": 2050,
+        "disk_writes": 512,
+        "initial_sort_runs": 0,
+        "materialized_merge_calls": 0,
+        "nodes": [
+          {
+            "comparisons": 23658496,
+            "depth": 0,
+            "estimated_rows": 337979,
+            "label": "nested_loop_join",
+            "page_reads": 1536,
+            "page_writes": 511,
+            "tuples_out": 4864
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 4864,
+            "label": "seqscan R",
+            "page_reads": 257,
+            "page_writes": 0,
+            "tuples_out": 4864
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 4864,
+            "label": "seqscan S",
+            "page_reads": 257,
+            "page_writes": 1,
+            "tuples_out": 4864
+          }
+        ],
+        "peak_pinned_pages": 64,
+        "remaining_pinned_pages": 0,
+        "totals": {
+          "comparisons": 23658496,
+          "page_reads": 2050,
+          "page_writes": 512,
+          "tuples_out": 4864
+        },
+        "temporary_files_after": 0,
+        "status": "measured",
+        "expected_output_rows": 4864,
+        "row_count_matches": true,
+        "algorithm": "nested_loop_join",
+        "left_pages": 256,
+        "right_pages": 256,
+        "left_rows": 4864,
+        "right_rows": 4864,
+        "frames": 64,
+        "formula_page_io": 1536
+      },
+      {
+        "disk_reads": 2050,
+        "disk_writes": 1542,
+        "initial_sort_runs": 20,
+        "materialized_merge_calls": 2,
+        "nodes": [
+          {
+            "comparisons": 70378,
+            "depth": 0,
+            "estimated_rows": 337979,
+            "label": "sort_merge_join",
+            "page_reads": 1536,
+            "page_writes": 1216,
+            "tuples_out": 4864
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 4864,
+            "label": "seqscan R",
+            "page_reads": 257,
+            "page_writes": 157,
+            "tuples_out": 4864
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 4864,
+            "label": "seqscan S",
+            "page_reads": 257,
+            "page_writes": 169,
+            "tuples_out": 4864
+          }
+        ],
+        "peak_pinned_pages": 11,
+        "remaining_pinned_pages": 0,
+        "totals": {
+          "comparisons": 70378,
+          "page_reads": 2050,
+          "page_writes": 1542,
+          "tuples_out": 4864
+        },
+        "temporary_files_after": 0,
+        "status": "measured",
+        "expected_output_rows": 4864,
+        "row_count_matches": true,
+        "algorithm": "sort_merge_join",
+        "left_pages": 256,
+        "right_pages": 256,
+        "left_rows": 4864,
+        "right_rows": 4864,
+        "frames": 64,
+        "formula_page_io": 2048
+      },
+      {
+        "disk_reads": 3900,
+        "disk_writes": 3223,
+        "initial_sort_runs": 0,
+        "materialized_merge_calls": 0,
+        "nodes": [
+          {
+            "comparisons": 5354,
+            "depth": 0,
+            "estimated_rows": 337979,
+            "label": "hash_join",
+            "page_reads": 3386,
+            "page_writes": 2783,
+            "tuples_out": 4864
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 4864,
+            "label": "seqscan R",
+            "page_reads": 257,
+            "page_writes": 218,
+            "tuples_out": 4864
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 4864,
+            "label": "seqscan S",
+            "page_reads": 257,
+            "page_writes": 222,
+            "tuples_out": 4864
+          }
+        ],
+        "peak_pinned_pages": 8,
+        "remaining_pinned_pages": 0,
+        "totals": {
+          "comparisons": 5354,
+          "page_reads": 3900,
+          "page_writes": 3223,
+          "tuples_out": 4864
+        },
+        "temporary_files_after": 0,
+        "status": "measured",
+        "expected_output_rows": 4864,
+        "row_count_matches": true,
+        "algorithm": "hash_join",
+        "left_pages": 256,
+        "right_pages": 256,
+        "left_rows": 4864,
+        "right_rows": 4864,
+        "frames": 64,
+        "formula_page_io": 1536
+      },
+      {
+        "disk_reads": 1282,
+        "disk_writes": 512,
+        "initial_sort_runs": 0,
+        "materialized_merge_calls": 0,
+        "nodes": [
+          {
+            "comparisons": 23658496,
+            "depth": 0,
+            "estimated_rows": 337979,
+            "label": "nested_loop_join",
+            "page_reads": 768,
+            "page_writes": 511,
+            "tuples_out": 4864
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 4864,
+            "label": "seqscan R",
+            "page_reads": 257,
+            "page_writes": 0,
+            "tuples_out": 4864
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 4864,
+            "label": "seqscan S",
+            "page_reads": 257,
+            "page_writes": 1,
+            "tuples_out": 4864
+          }
+        ],
+        "peak_pinned_pages": 256,
+        "remaining_pinned_pages": 0,
+        "totals": {
+          "comparisons": 23658496,
+          "page_reads": 1282,
+          "page_writes": 512,
+          "tuples_out": 4864
+        },
+        "temporary_files_after": 0,
+        "status": "measured",
+        "expected_output_rows": 4864,
+        "row_count_matches": true,
+        "algorithm": "nested_loop_join",
+        "left_pages": 256,
+        "right_pages": 256,
+        "left_rows": 4864,
+        "right_rows": 4864,
+        "frames": 256,
+        "formula_page_io": 768
+      },
+      {
+        "disk_reads": 2042,
+        "disk_writes": 1538,
+        "initial_sort_runs": 20,
+        "materialized_merge_calls": 2,
+        "nodes": [
+          {
+            "comparisons": 70378,
+            "depth": 0,
+            "estimated_rows": 337979,
+            "label": "sort_merge_join",
+            "page_reads": 1528,
+            "page_writes": 1363,
+            "tuples_out": 4864
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 4864,
+            "label": "seqscan R",
+            "page_reads": 257,
+            "page_writes": 55,
+            "tuples_out": 4864
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 4864,
+            "label": "seqscan S",
+            "page_reads": 257,
+            "page_writes": 120,
+            "tuples_out": 4864
+          }
+        ],
+        "peak_pinned_pages": 11,
+        "remaining_pinned_pages": 0,
+        "totals": {
+          "comparisons": 70378,
+          "page_reads": 2042,
+          "page_writes": 1538,
+          "tuples_out": 4864
+        },
+        "temporary_files_after": 0,
+        "status": "measured",
+        "expected_output_rows": 4864,
+        "row_count_matches": true,
+        "algorithm": "sort_merge_join",
+        "left_pages": 256,
+        "right_pages": 256,
+        "left_rows": 4864,
+        "right_rows": 4864,
+        "frames": 256,
+        "formula_page_io": 1024
+      },
+      {
+        "disk_reads": 2285,
+        "disk_writes": 1765,
+        "initial_sort_runs": 0,
+        "materialized_merge_calls": 0,
+        "nodes": [
+          {
+            "comparisons": 4912,
+            "depth": 0,
+            "estimated_rows": 337979,
+            "label": "hash_join",
+            "page_reads": 1771,
+            "page_writes": 1393,
+            "tuples_out": 4864
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 4864,
+            "label": "seqscan R",
+            "page_reads": 257,
+            "page_writes": 173,
+            "tuples_out": 4864
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 4864,
+            "label": "seqscan S",
+            "page_reads": 257,
+            "page_writes": 199,
+            "tuples_out": 4864
+          }
+        ],
+        "peak_pinned_pages": 5,
+        "remaining_pinned_pages": 0,
+        "totals": {
+          "comparisons": 4912,
+          "page_reads": 2285,
+          "page_writes": 1765,
+          "tuples_out": 4864
+        },
+        "temporary_files_after": 0,
+        "status": "measured",
+        "expected_output_rows": 4864,
+        "row_count_matches": true,
+        "algorithm": "hash_join",
+        "left_pages": 256,
+        "right_pages": 256,
+        "left_rows": 4864,
+        "right_rows": 4864,
+        "frames": 256,
+        "formula_page_io": 1536
+      }
+    ],
+    "sort": [
+      {
+        "status": "measured",
+        "disk_reads": 3628,
+        "disk_writes": 1231,
+        "totals": {
+          "comparisons": 2964,
+          "page_reads": 3628,
+          "page_writes": 1231,
+          "tuples_out": 152
+        },
+        "nodes": [
+          {
+            "comparisons": 2964,
+            "page_reads": 3620,
+            "page_writes": 1231,
+            "tuples_out": 152,
+            "label": "sort",
+            "depth": 0
+          },
+          {
+            "comparisons": 0,
+            "page_reads": 8,
+            "page_writes": 0,
+            "tuples_out": 152,
+            "label": "temporary input",
+            "depth": 1
+          }
+        ],
+        "initial_sort_runs": 4,
+        "materialized_merge_calls": 3,
+        "peak_pinned_pages": 3,
+        "remaining_pinned_pages": 0,
+        "temporary_files_after": 0,
+        "sorted_key_order": true,
+        "input_method": "sort-only worked example: flushed eight-page temporary input; all eight input pages reread",
+        "expected_output_rows": 152,
+        "row_count_matches": true,
+        "input_pages": 8,
+        "frames": 3,
+        "formula_passes": 3,
+        "materialized_merge_levels": 2,
+        "observed_merge_schedule_matches": true,
+        "measured_algorithm_passes": 4,
+        "pass_method": "Observed generation/merge call counts; levels derived from fixed B-1 fan-in and checked against merge calls. Includes final file-read pass."
+      },
+      {
+        "disk_reads": 34377,
+        "disk_writes": 11556,
+        "initial_sort_runs": 11,
+        "materialized_merge_calls": 6,
+        "nodes": [
+          {
+            "comparisons": 17822,
+            "depth": 0,
+            "estimated_rows": 608,
+            "label": "sort",
+            "page_reads": 34344,
+            "page_writes": 11556,
+            "tuples_out": 608
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 608,
+            "label": "seqscan R",
+            "page_reads": 33,
+            "page_writes": 0,
+            "tuples_out": 608
+          }
+        ],
+        "peak_pinned_pages": 4,
+        "remaining_pinned_pages": 0,
+        "sorted_key_order": true,
+        "totals": {
+          "comparisons": 17822,
+          "page_reads": 34377,
+          "page_writes": 11556,
+          "tuples_out": 608
+        },
+        "temporary_files_after": 0,
+        "status": "measured",
+        "expected_output_rows": 608,
+        "row_count_matches": true,
+        "input_pages": 32,
+        "frames": 4,
+        "formula_passes": 3,
+        "materialized_merge_levels": 3,
+        "observed_merge_schedule_matches": true,
+        "measured_algorithm_passes": 5,
+        "pass_method": "Observed generation/merge call counts; levels derived from fixed B-1 fan-in and checked against merge calls. Includes final file-read pass."
+      },
+      {
+        "disk_reads": 89374,
+        "disk_writes": 30041,
+        "initial_sort_runs": 27,
+        "materialized_merge_calls": 13,
+        "nodes": [
+          {
+            "comparisons": 46702,
+            "depth": 0,
+            "estimated_rows": 1520,
+            "label": "sort",
+            "page_reads": 89293,
+            "page_writes": 30041,
+            "tuples_out": 1520
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 1520,
+            "label": "seqscan R",
+            "page_reads": 81,
+            "page_writes": 0,
+            "tuples_out": 1520
+          }
+        ],
+        "peak_pinned_pages": 4,
+        "remaining_pinned_pages": 0,
+        "sorted_key_order": true,
+        "totals": {
+          "comparisons": 46702,
+          "page_reads": 89374,
+          "page_writes": 30041,
+          "tuples_out": 1520
+        },
+        "temporary_files_after": 0,
+        "status": "measured",
+        "expected_output_rows": 1520,
+        "row_count_matches": true,
+        "input_pages": 80,
+        "frames": 4,
+        "formula_passes": 4,
+        "materialized_merge_levels": 3,
+        "observed_merge_schedule_matches": true,
+        "measured_algorithm_passes": 5,
+        "pass_method": "Observed generation/merge call counts; levels derived from fixed B-1 fan-in and checked against merge calls. Includes final file-read pass."
+      },
+      {
+        "disk_reads": 2951,
+        "disk_writes": 235,
+        "initial_sort_runs": 6,
+        "materialized_merge_calls": 1,
+        "nodes": [
+          {
+            "comparisons": 210140,
+            "depth": 0,
+            "estimated_rows": 1520,
+            "label": "sort",
+            "page_reads": 2870,
+            "page_writes": 173,
+            "tuples_out": 1520
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 1520,
+            "label": "seqscan R",
+            "page_reads": 81,
+            "page_writes": 62,
+            "tuples_out": 1520
+          }
+        ],
+        "peak_pinned_pages": 7,
+        "remaining_pinned_pages": 0,
+        "sorted_key_order": true,
+        "totals": {
+          "comparisons": 210140,
+          "page_reads": 2951,
+          "page_writes": 235,
+          "tuples_out": 1520
+        },
+        "temporary_files_after": 0,
+        "status": "measured",
+        "expected_output_rows": 1520,
+        "row_count_matches": true,
+        "input_pages": 80,
+        "frames": 16,
+        "formula_passes": 2,
+        "materialized_merge_levels": 1,
+        "observed_merge_schedule_matches": true,
+        "measured_algorithm_passes": 3,
+        "pass_method": "Observed generation/merge call counts; levels derived from fixed B-1 fan-in and checked against merge calls. Includes final file-read pass."
+      },
+      {
+        "disk_reads": 12716,
+        "disk_writes": 1275,
+        "initial_sort_runs": 22,
+        "materialized_merge_calls": 3,
+        "nodes": [
+          {
+            "comparisons": 890910,
+            "depth": 0,
+            "estimated_rows": 6080,
+            "label": "sort",
+            "page_reads": 12395,
+            "page_writes": 1005,
+            "tuples_out": 6080
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 6080,
+            "label": "seqscan R",
+            "page_reads": 321,
+            "page_writes": 270,
+            "tuples_out": 6080
+          }
+        ],
+        "peak_pinned_pages": 16,
+        "remaining_pinned_pages": 0,
+        "sorted_key_order": true,
+        "totals": {
+          "comparisons": 890910,
+          "page_reads": 12716,
+          "page_writes": 1275,
+          "tuples_out": 6080
+        },
+        "temporary_files_after": 0,
+        "status": "measured",
+        "expected_output_rows": 6080,
+        "row_count_matches": true,
+        "input_pages": 320,
+        "frames": 16,
+        "formula_passes": 3,
+        "materialized_merge_levels": 2,
+        "observed_merge_schedule_matches": true,
+        "measured_algorithm_passes": 4,
+        "pass_method": "Observed generation/merge call counts; levels derived from fixed B-1 fan-in and checked against merge calls. Includes final file-read pass."
+      },
+      {
+        "disk_reads": 1001,
+        "disk_writes": 707,
+        "initial_sort_runs": 12,
+        "materialized_merge_calls": 1,
+        "nodes": [
+          {
+            "comparisons": 1572192,
+            "depth": 0,
+            "estimated_rows": 6080,
+            "label": "sort",
+            "page_reads": 680,
+            "page_writes": 502,
+            "tuples_out": 6080
+          },
+          {
+            "comparisons": 0,
+            "depth": 1,
+            "estimated_rows": 6080,
+            "label": "seqscan R",
+            "page_reads": 321,
+            "page_writes": 205,
+            "tuples_out": 6080
+          }
+        ],
+        "peak_pinned_pages": 13,
+        "remaining_pinned_pages": 0,
+        "sorted_key_order": true,
+        "totals": {
+          "comparisons": 1572192,
+          "page_reads": 1001,
+          "page_writes": 707,
+          "tuples_out": 6080
+        },
+        "temporary_files_after": 0,
+        "status": "measured",
+        "expected_output_rows": 6080,
+        "row_count_matches": true,
+        "input_pages": 320,
+        "frames": 64,
+        "formula_passes": 2,
+        "materialized_merge_levels": 1,
+        "observed_merge_schedule_matches": true,
+        "measured_algorithm_passes": 3,
+        "pass_method": "Observed generation/merge call counts; levels derived from fixed B-1 fan-in and checked against merge calls. Includes final file-read pass."
+      }
+    ],
+    "skew": [
+      {
+        "after_open_page_reads": 143,
+        "after_open_page_writes": 31,
+        "fallback_partition_count": 3,
+        "open_page_reads": 558,
+        "open_page_writes": 531,
+        "page_reads": 701,
+        "page_writes": 562,
+        "partitions": [
+          {
+            "left_pages": 8,
+            "right_pages": 8
+          },
+          {
+            "left_pages": 7,
+            "right_pages": 7
+          },
+          {
+            "left_pages": 8,
+            "right_pages": 8
+          }
+        ],
+        "peak_pinned_pages": 4,
+        "rows": 400,
+        "skew_fraction": 0,
+        "frames": 4,
+        "rows_per_input": 400
+      },
+      {
+        "after_open_page_reads": 162,
+        "after_open_page_writes": 21,
+        "fallback_partition_count": 3,
+        "open_page_reads": 368,
+        "open_page_writes": 355,
+        "page_reads": 530,
+        "page_writes": 376,
+        "partitions": [
+          {
+            "left_pages": 13,
+            "right_pages": 13
+          },
+          {
+            "left_pages": 5,
+            "right_pages": 5
+          },
+          {
+            "left_pages": 5,
+            "right_pages": 5
+          }
+        ],
+        "peak_pinned_pages": 4,
+        "rows": 25840,
+        "skew_fraction": 0.4,
+        "frames": 4,
+        "rows_per_input": 400
+      }
+    ],
+    "crossovers": [
+      {
+        "input_pages_each": 4,
+        "frames": 4,
+        "best_page_io": 30,
+        "winners": [
+          "nested_loop_join"
+        ]
+      },
+      {
+        "input_pages_each": 4,
+        "frames": 16,
+        "best_page_io": 10,
+        "winners": [
+          "nested_loop_join"
+        ]
+      },
+      {
+        "input_pages_each": 4,
+        "frames": 64,
+        "best_page_io": 10,
+        "winners": [
+          "nested_loop_join",
+          "sort_merge_join"
+        ]
+      },
+      {
+        "input_pages_each": 4,
+        "frames": 256,
+        "best_page_io": 10,
+        "winners": [
+          "nested_loop_join",
+          "sort_merge_join",
+          "hash_join"
+        ]
+      },
+      {
+        "input_pages_each": 64,
+        "frames": 4,
+        "best_page_io": 2370,
+        "winners": [
+          "nested_loop_join"
+        ]
+      },
+      {
+        "input_pages_each": 64,
+        "frames": 16,
+        "best_page_io": 642,
+        "winners": [
+          "nested_loop_join"
+        ]
+      },
+      {
+        "input_pages_each": 64,
+        "frames": 64,
+        "best_page_io": 450,
+        "winners": [
+          "nested_loop_join"
+        ]
+      },
+      {
+        "input_pages_each": 64,
+        "frames": 256,
+        "best_page_io": 130,
+        "winners": [
+          "nested_loop_join"
+        ]
+      },
+      {
+        "input_pages_each": 256,
+        "frames": 4,
+        "best_page_io": 22116,
+        "winners": [
+          "hash_join"
+        ]
+      },
+      {
+        "input_pages_each": 256,
+        "frames": 16,
+        "best_page_io": 6146,
+        "winners": [
+          "nested_loop_join"
+        ]
+      },
+      {
+        "input_pages_each": 256,
+        "frames": 64,
+        "best_page_io": 2562,
+        "winners": [
+          "nested_loop_join"
+        ]
+      },
+      {
+        "input_pages_each": 256,
+        "frames": 256,
+        "best_page_io": 1794,
+        "winners": [
+          "nested_loop_join"
+        ]
+      }
+    ]
+  },
+  "m4": {
+    "ablation_controls": {
+      "status": "ready",
+      "method": "Measurement-only copied optimizer with seven guarded rules; production code unchanged"
+    },
+    "estimation": {
+      "status": "blocked",
+      "reason": "Supplied 20-query workload and dataset not found locally"
+    },
+    "optimization_payoff": {
+      "status": "blocked",
+      "reason": "Supplied 20-query workload and dataset not found locally"
+    },
+    "rewrite_ablation": {
+      "status": "blocked",
+      "reason": "Supplied 20-query workload and dataset not found locally"
+    },
+    "correlation": {
+      "status": "blocked",
+      "reason": "Supplied 20-query workload and dataset not found locally"
+    },
+    "postgresql": {
+      "status": "blocked",
+      "reason": "Need the supplied 20 queries and data; local PostgreSQL setup was checked separately"
+    },
+    "four_relation_dp": {
+      "status": "measured",
+      "source": "generated deterministic fixture",
+      "sql": "SELECT Emp.eid FROM Emp JOIN Dept ON Emp.did=Dept.did JOIN Third ON Dept.did=Third.did JOIN Fourth ON Third.did=Fourth.did;",
+      "table": "subset\tbest plan (left/outer first)\test_rows\tpages\tcost\n{Emp}\tproject(Emp)\t4\t1\t1\n{Dept}\tproject(Dept)\t2\t1\t1\n{Emp,Dept}\tnested_loop_join(project(Dept), project(Emp))\t4\t1\t2\n{Third}\tproject(Third)\t2\t1\t1\n{Emp,Third}\tnested_loop_join(project(Third), project(Emp))\t8\t1\t2\n{Dept,Third}\tnested_loop_join(project(Third), project(Dept))\t2\t1\t2\n{Emp,Dept,Third}\tnested_loop_join(nested_loop_join(project(Third), project(Dept)), project(Emp))\t4\t1\t4\n{Fourth}\tFourth\t2\t1\t1\n{Emp,Fourth}\tnested_loop_join(Fourth, project(Emp))\t8\t1\t2\n{Dept,Fourth}\tnested_loop_join(Fourth, project(Dept))\t4\t1\t2\n{Emp,Dept,Fourth}\tnested_loop_join(nested_loop_join(Fourth, project(Dept)), project(Emp))\t8\t1\t4\n{Third,Fourth}\tnested_loop_join(Fourth, project(Third))\t2\t1\t2\n{Emp,Third,Fourth}\tnested_loop_join(nested_loop_join(Fourth, project(Emp)), project(Third))\t8\t1\t4\n{Dept,Third,Fourth}\tnested_loop_join(nested_loop_join(Fourth, project(Third)), project(Dept))\t2\t1\t4\n{Emp,Dept,Third,Fourth}\tnested_loop_join(nested_loop_join(nested_loop_join(Fourth, project(Third)), project(Dept)), project(Emp))\t4\t1\t6\n"
+    }
+  },
+  "integration": {
+    "status": "pending",
+    "reason": "The hidden 25-query workload has not been released; user requested the supplied 20-query comparison locally instead"
+  },
+  "setup_checks": {
+    "purpose": "Setup/harness checks on existing/generated fixtures, not the supplied twenty-query workload",
+    "postgresql_comparisons": [
+      {
+        "matches_postgresql_bag": true,
+        "vql_rows": 1,
+        "postgresql_rows": 1,
+        "vql_only_examples": [],
+        "postgresql_only_examples": [],
+        "name": "compound",
+        "sql": "SELECT e.name FROM Emp AS e,Dept AS d WHERE e.did=d.did AND e.age>30 AND d.budget>1000;"
+      },
+      {
+        "matches_postgresql_bag": true,
+        "vql_rows": 2,
+        "postgresql_rows": 2,
+        "vql_only_examples": [],
+        "postgresql_only_examples": [],
+        "name": "alias",
+        "sql": "SELECT e.name FROM Emp AS e WHERE e.age>30;"
+      },
+      {
+        "matches_postgresql_bag": true,
+        "vql_rows": 1,
+        "postgresql_rows": 1,
+        "vql_only_examples": [],
+        "postgresql_only_examples": [],
+        "name": "grouping",
+        "sql": "SELECT did,COUNT(*) AS n FROM Emp GROUP BY did HAVING did=10;"
+      },
+      {
+        "matches_postgresql_bag": true,
+        "vql_rows": 2,
+        "postgresql_rows": 2,
+        "vql_only_examples": [],
+        "postgresql_only_examples": [],
+        "name": "no_op",
+        "sql": "SELECT * FROM Emp WHERE age>25 AND salary>100;"
+      },
+      {
+        "matches_postgresql_bag": true,
+        "vql_rows": 2,
+        "postgresql_rows": 2,
+        "vql_only_examples": [],
+        "postgresql_only_examples": [],
+        "name": "distinct",
+        "sql": "SELECT DISTINCT city FROM Emp;"
+      },
+      {
+        "matches_postgresql_bag": true,
+        "vql_rows": 6,
+        "postgresql_rows": 6,
+        "vql_only_examples": [],
+        "postgresql_only_examples": [],
+        "name": "union_all",
+        "sql": "SELECT city FROM Emp UNION ALL SELECT city FROM Dept;"
+      },
+      {
+        "matches_postgresql_bag": true,
+        "vql_rows": 1,
+        "postgresql_rows": 1,
+        "vql_only_examples": [],
+        "postgresql_only_examples": [],
+        "name": "empty_count",
+        "sql": "SELECT COUNT(*) FROM Empty;"
+      },
+      {
+        "matches_postgresql_bag": true,
+        "vql_rows": 4,
+        "postgresql_rows": 4,
+        "vql_only_examples": [],
+        "postgresql_only_examples": [],
+        "name": "csv",
+        "sql": "SELECT * FROM Csv ORDER BY id;"
+      },
+      {
+        "matches_postgresql_bag": false,
+        "vql_rows": 1,
+        "postgresql_rows": 1,
+        "vql_only_examples": [
+          [
+            "[\"250.0000\"]",
+            1
+          ]
+        ],
+        "postgresql_only_examples": [
+          [
+            "[250.0]",
+            1
+          ]
+        ],
+        "name": "avg_type",
+        "sql": "SELECT AVG(salary) FROM Emp;",
+        "known_engine_difference": "VQL emits AVG as VARCHAR; PostgreSQL emits a number"
+      },
+      {
+        "matches_postgresql_bag": false,
+        "vql_rows": 4,
+        "postgresql_rows": 4,
+        "vql_only_examples": [
+          [
+            "[10,\"CS\",2000,\"Ottawa\",1,\"Ada\",10,40,100,1,\"Ottawa\"]",
+            1
+          ],
+          [
+            "[10,\"CS\",2000,\"Ottawa\",2,\"Bob\",10,30,200,1,\"Ottawa\"]",
+            1
+          ],
+          [
+            "[20,\"Math\",500,\"Toronto\",3,\"Cal\",20,20,300,1,\"Toronto\"]",
+            1
+          ]
+        ],
+        "postgresql_only_examples": [
+          [
+            "[2,\"Bob\",10,30,200,1,\"Ottawa\",10,\"CS\",2000,\"Ottawa\"]",
+            1
+          ],
+          [
+            "[1,\"Ada\",10,40,100,1,\"Ottawa\",10,\"CS\",2000,\"Ottawa\"]",
+            1
+          ],
+          [
+            "[4,\"Dee\",20,50,400,2,\"Toronto\",20,\"Math\",500,\"Toronto\"]",
+            1
+          ]
+        ],
+        "name": "star_join",
+        "sql": "SELECT * FROM Emp JOIN Dept ON Emp.did=Dept.did;",
+        "known_engine_difference": "Current optimizer changes SELECT * field order when it reorders this join"
+      }
+    ],
+    "ablation_controls": [
+      {
+        "rule": 1,
+        "description": "split SELECT conjunctions",
+        "all_enabled_plan_matches_production": true,
+        "disabled_plan_changes": true,
+        "output_bag_preserved": true,
+        "disabled_matches_postgresql": true,
+        "with_rule_page_io": 6,
+        "without_rule_page_io": 6,
+        "with_rule": {
+          "disk_reads": 5,
+          "disk_writes": 1,
+          "initial_sort_runs": 0,
+          "materialized_merge_calls": 0,
+          "nodes": [
+            {
+              "comparisons": 0,
+              "depth": 0,
+              "estimated_rows": 1,
+              "label": "project",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 1
+            },
+            {
+              "comparisons": 2,
+              "depth": 1,
+              "estimated_rows": 1,
+              "label": "nested_loop_join",
+              "page_reads": 1,
+              "page_writes": 1,
+              "tuples_out": 1
+            },
+            {
+              "comparisons": 0,
+              "depth": 2,
+              "estimated_rows": 1,
+              "label": "rename",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 1
+            },
+            {
+              "comparisons": 2,
+              "depth": 3,
+              "estimated_rows": 1,
+              "label": "filter",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 1
+            },
+            {
+              "comparisons": 0,
+              "depth": 4,
+              "estimated_rows": 2,
+              "label": "project",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 2
+            },
+            {
+              "comparisons": 0,
+              "depth": 5,
+              "estimated_rows": 2,
+              "label": "seqscan Dept",
+              "page_reads": 2,
+              "page_writes": 0,
+              "tuples_out": 2
+            },
+            {
+              "comparisons": 0,
+              "depth": 2,
+              "estimated_rows": 2,
+              "label": "rename",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 2
+            },
+            {
+              "comparisons": 4,
+              "depth": 3,
+              "estimated_rows": 2,
+              "label": "filter",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 2
+            },
+            {
+              "comparisons": 0,
+              "depth": 4,
+              "estimated_rows": 4,
+              "label": "project",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 4
+            },
+            {
+              "comparisons": 0,
+              "depth": 5,
+              "estimated_rows": 4,
+              "label": "seqscan Emp",
+              "page_reads": 2,
+              "page_writes": 0,
+              "tuples_out": 4
+            }
+          ],
+          "peak_pinned_pages": 4,
+          "remaining_pinned_pages": 0,
+          "totals": {
+            "comparisons": 8,
+            "page_reads": 5,
+            "page_writes": 1,
+            "tuples_out": 1
+          },
+          "temporary_files_after": 0,
+          "status": "measured"
+        },
+        "without_rule": {
+          "disk_reads": 5,
+          "disk_writes": 1,
+          "initial_sort_runs": 0,
+          "materialized_merge_calls": 0,
+          "nodes": [
+            {
+              "comparisons": 0,
+              "depth": 0,
+              "estimated_rows": 1,
+              "label": "project",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 1
+            },
+            {
+              "comparisons": 8,
+              "depth": 1,
+              "estimated_rows": 1,
+              "label": "filter",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 1
+            },
+            {
+              "comparisons": 8,
+              "depth": 2,
+              "estimated_rows": 8,
+              "label": "nested_loop_join",
+              "page_reads": 1,
+              "page_writes": 1,
+              "tuples_out": 8
+            },
+            {
+              "comparisons": 0,
+              "depth": 3,
+              "estimated_rows": 2,
+              "label": "rename",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 2
+            },
+            {
+              "comparisons": 0,
+              "depth": 4,
+              "estimated_rows": 2,
+              "label": "project",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 2
+            },
+            {
+              "comparisons": 0,
+              "depth": 5,
+              "estimated_rows": 2,
+              "label": "seqscan Dept",
+              "page_reads": 2,
+              "page_writes": 0,
+              "tuples_out": 2
+            },
+            {
+              "comparisons": 0,
+              "depth": 3,
+              "estimated_rows": 4,
+              "label": "rename",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 4
+            },
+            {
+              "comparisons": 0,
+              "depth": 4,
+              "estimated_rows": 4,
+              "label": "project",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 4
+            },
+            {
+              "comparisons": 0,
+              "depth": 5,
+              "estimated_rows": 4,
+              "label": "seqscan Emp",
+              "page_reads": 2,
+              "page_writes": 0,
+              "tuples_out": 4
+            }
+          ],
+          "peak_pinned_pages": 4,
+          "remaining_pinned_pages": 0,
+          "totals": {
+            "comparisons": 16,
+            "page_reads": 5,
+            "page_writes": 1,
+            "tuples_out": 1
+          },
+          "temporary_files_after": 0,
+          "status": "measured"
+        }
+      },
+      {
+        "rule": 2,
+        "description": "push single-sided SELECT below join/cross",
+        "all_enabled_plan_matches_production": true,
+        "disabled_plan_changes": true,
+        "output_bag_preserved": true,
+        "disabled_matches_postgresql": true,
+        "with_rule_page_io": 6,
+        "without_rule_page_io": 6,
+        "with_rule": {
+          "disk_reads": 5,
+          "disk_writes": 1,
+          "initial_sort_runs": 0,
+          "materialized_merge_calls": 0,
+          "nodes": [
+            {
+              "comparisons": 0,
+              "depth": 0,
+              "estimated_rows": 1,
+              "label": "project",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 1
+            },
+            {
+              "comparisons": 2,
+              "depth": 1,
+              "estimated_rows": 1,
+              "label": "nested_loop_join",
+              "page_reads": 1,
+              "page_writes": 1,
+              "tuples_out": 1
+            },
+            {
+              "comparisons": 0,
+              "depth": 2,
+              "estimated_rows": 1,
+              "label": "rename",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 1
+            },
+            {
+              "comparisons": 2,
+              "depth": 3,
+              "estimated_rows": 1,
+              "label": "filter",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 1
+            },
+            {
+              "comparisons": 0,
+              "depth": 4,
+              "estimated_rows": 2,
+              "label": "project",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 2
+            },
+            {
+              "comparisons": 0,
+              "depth": 5,
+              "estimated_rows": 2,
+              "label": "seqscan Dept",
+              "page_reads": 2,
+              "page_writes": 0,
+              "tuples_out": 2
+            },
+            {
+              "comparisons": 0,
+              "depth": 2,
+              "estimated_rows": 2,
+              "label": "rename",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 2
+            },
+            {
+              "comparisons": 4,
+              "depth": 3,
+              "estimated_rows": 2,
+              "label": "filter",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 2
+            },
+            {
+              "comparisons": 0,
+              "depth": 4,
+              "estimated_rows": 4,
+              "label": "project",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 4
+            },
+            {
+              "comparisons": 0,
+              "depth": 5,
+              "estimated_rows": 4,
+              "label": "seqscan Emp",
+              "page_reads": 2,
+              "page_writes": 0,
+              "tuples_out": 4
+            }
+          ],
+          "peak_pinned_pages": 4,
+          "remaining_pinned_pages": 0,
+          "totals": {
+            "comparisons": 8,
+            "page_reads": 5,
+            "page_writes": 1,
+            "tuples_out": 1
+          },
+          "temporary_files_after": 0,
+          "status": "measured"
+        },
+        "without_rule": {
+          "disk_reads": 5,
+          "disk_writes": 1,
+          "initial_sort_runs": 0,
+          "materialized_merge_calls": 0,
+          "nodes": [
+            {
+              "comparisons": 0,
+              "depth": 0,
+              "estimated_rows": 1,
+              "label": "project",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 1
+            },
+            {
+              "comparisons": 4,
+              "depth": 1,
+              "estimated_rows": 1,
+              "label": "filter",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 1
+            },
+            {
+              "comparisons": 8,
+              "depth": 2,
+              "estimated_rows": 4,
+              "label": "nested_loop_join",
+              "page_reads": 1,
+              "page_writes": 1,
+              "tuples_out": 4
+            },
+            {
+              "comparisons": 0,
+              "depth": 3,
+              "estimated_rows": 2,
+              "label": "rename",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 2
+            },
+            {
+              "comparisons": 0,
+              "depth": 4,
+              "estimated_rows": 2,
+              "label": "project",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 2
+            },
+            {
+              "comparisons": 0,
+              "depth": 5,
+              "estimated_rows": 2,
+              "label": "seqscan Dept",
+              "page_reads": 2,
+              "page_writes": 0,
+              "tuples_out": 2
+            },
+            {
+              "comparisons": 0,
+              "depth": 3,
+              "estimated_rows": 4,
+              "label": "rename",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 4
+            },
+            {
+              "comparisons": 0,
+              "depth": 4,
+              "estimated_rows": 4,
+              "label": "project",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 4
+            },
+            {
+              "comparisons": 0,
+              "depth": 5,
+              "estimated_rows": 4,
+              "label": "seqscan Emp",
+              "page_reads": 2,
+              "page_writes": 0,
+              "tuples_out": 4
+            }
+          ],
+          "peak_pinned_pages": 4,
+          "remaining_pinned_pages": 0,
+          "totals": {
+            "comparisons": 12,
+            "page_reads": 5,
+            "page_writes": 1,
+            "tuples_out": 1
+          },
+          "temporary_files_after": 0,
+          "status": "measured"
+        }
+      },
+      {
+        "rule": 3,
+        "description": "convert cross plus equality SELECT into join",
+        "all_enabled_plan_matches_production": true,
+        "disabled_plan_changes": true,
+        "output_bag_preserved": true,
+        "disabled_matches_postgresql": true,
+        "with_rule_page_io": 6,
+        "without_rule_page_io": 6,
+        "with_rule": {
+          "disk_reads": 5,
+          "disk_writes": 1,
+          "initial_sort_runs": 0,
+          "materialized_merge_calls": 0,
+          "nodes": [
+            {
+              "comparisons": 0,
+              "depth": 0,
+              "estimated_rows": 1,
+              "label": "project",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 1
+            },
+            {
+              "comparisons": 2,
+              "depth": 1,
+              "estimated_rows": 1,
+              "label": "nested_loop_join",
+              "page_reads": 1,
+              "page_writes": 1,
+              "tuples_out": 1
+            },
+            {
+              "comparisons": 0,
+              "depth": 2,
+              "estimated_rows": 1,
+              "label": "rename",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 1
+            },
+            {
+              "comparisons": 2,
+              "depth": 3,
+              "estimated_rows": 1,
+              "label": "filter",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 1
+            },
+            {
+              "comparisons": 0,
+              "depth": 4,
+              "estimated_rows": 2,
+              "label": "project",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 2
+            },
+            {
+              "comparisons": 0,
+              "depth": 5,
+              "estimated_rows": 2,
+              "label": "seqscan Dept",
+              "page_reads": 2,
+              "page_writes": 0,
+              "tuples_out": 2
+            },
+            {
+              "comparisons": 0,
+              "depth": 2,
+              "estimated_rows": 2,
+              "label": "rename",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 2
+            },
+            {
+              "comparisons": 4,
+              "depth": 3,
+              "estimated_rows": 2,
+              "label": "filter",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 2
+            },
+            {
+              "comparisons": 0,
+              "depth": 4,
+              "estimated_rows": 4,
+              "label": "project",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 4
+            },
+            {
+              "comparisons": 0,
+              "depth": 5,
+              "estimated_rows": 4,
+              "label": "seqscan Emp",
+              "page_reads": 2,
+              "page_writes": 0,
+              "tuples_out": 4
+            }
+          ],
+          "peak_pinned_pages": 4,
+          "remaining_pinned_pages": 0,
+          "totals": {
+            "comparisons": 8,
+            "page_reads": 5,
+            "page_writes": 1,
+            "tuples_out": 1
+          },
+          "temporary_files_after": 0,
+          "status": "measured"
+        },
+        "without_rule": {
+          "disk_reads": 5,
+          "disk_writes": 1,
+          "initial_sort_runs": 0,
+          "materialized_merge_calls": 0,
+          "nodes": [
+            {
+              "comparisons": 0,
+              "depth": 0,
+              "estimated_rows": 1,
+              "label": "project",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 1
+            },
+            {
+              "comparisons": 8,
+              "depth": 1,
+              "estimated_rows": 1,
+              "label": "filter",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 1
+            },
+            {
+              "comparisons": 8,
+              "depth": 2,
+              "estimated_rows": 8,
+              "label": "nested_loop_join",
+              "page_reads": 1,
+              "page_writes": 1,
+              "tuples_out": 8
+            },
+            {
+              "comparisons": 0,
+              "depth": 3,
+              "estimated_rows": 2,
+              "label": "rename",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 2
+            },
+            {
+              "comparisons": 0,
+              "depth": 4,
+              "estimated_rows": 2,
+              "label": "project",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 2
+            },
+            {
+              "comparisons": 0,
+              "depth": 5,
+              "estimated_rows": 2,
+              "label": "seqscan Dept",
+              "page_reads": 2,
+              "page_writes": 0,
+              "tuples_out": 2
+            },
+            {
+              "comparisons": 0,
+              "depth": 3,
+              "estimated_rows": 4,
+              "label": "rename",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 4
+            },
+            {
+              "comparisons": 0,
+              "depth": 4,
+              "estimated_rows": 4,
+              "label": "project",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 4
+            },
+            {
+              "comparisons": 0,
+              "depth": 5,
+              "estimated_rows": 4,
+              "label": "seqscan Emp",
+              "page_reads": 2,
+              "page_writes": 0,
+              "tuples_out": 4
+            }
+          ],
+          "peak_pinned_pages": 4,
+          "remaining_pinned_pages": 0,
+          "totals": {
+            "comparisons": 16,
+            "page_reads": 5,
+            "page_writes": 1,
+            "tuples_out": 1
+          },
+          "temporary_files_after": 0,
+          "status": "measured"
+        }
+      },
+      {
+        "rule": 4,
+        "description": "push SELECT through rename/UNION/UNION ALL",
+        "all_enabled_plan_matches_production": true,
+        "disabled_plan_changes": true,
+        "output_bag_preserved": true,
+        "disabled_matches_postgresql": true,
+        "with_rule_page_io": 2,
+        "without_rule_page_io": 2,
+        "with_rule": {
+          "disk_reads": 2,
+          "disk_writes": 0,
+          "initial_sort_runs": 0,
+          "materialized_merge_calls": 0,
+          "nodes": [
+            {
+              "comparisons": 0,
+              "depth": 0,
+              "estimated_rows": 2,
+              "label": "project",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 2
+            },
+            {
+              "comparisons": 0,
+              "depth": 1,
+              "estimated_rows": 2,
+              "label": "rename",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 2
+            },
+            {
+              "comparisons": 4,
+              "depth": 2,
+              "estimated_rows": 2,
+              "label": "filter",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 2
+            },
+            {
+              "comparisons": 0,
+              "depth": 3,
+              "estimated_rows": 4,
+              "label": "project",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 4
+            },
+            {
+              "comparisons": 0,
+              "depth": 4,
+              "estimated_rows": 4,
+              "label": "seqscan Emp",
+              "page_reads": 2,
+              "page_writes": 0,
+              "tuples_out": 4
+            }
+          ],
+          "peak_pinned_pages": 2,
+          "remaining_pinned_pages": 0,
+          "totals": {
+            "comparisons": 4,
+            "page_reads": 2,
+            "page_writes": 0,
+            "tuples_out": 2
+          },
+          "temporary_files_after": 0,
+          "status": "measured"
+        },
+        "without_rule": {
+          "disk_reads": 2,
+          "disk_writes": 0,
+          "initial_sort_runs": 0,
+          "materialized_merge_calls": 0,
+          "nodes": [
+            {
+              "comparisons": 0,
+              "depth": 0,
+              "estimated_rows": 2,
+              "label": "project",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 2
+            },
+            {
+              "comparisons": 4,
+              "depth": 1,
+              "estimated_rows": 2,
+              "label": "filter",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 2
+            },
+            {
+              "comparisons": 0,
+              "depth": 2,
+              "estimated_rows": 4,
+              "label": "rename",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 4
+            },
+            {
+              "comparisons": 0,
+              "depth": 3,
+              "estimated_rows": 4,
+              "label": "project",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 4
+            },
+            {
+              "comparisons": 0,
+              "depth": 4,
+              "estimated_rows": 4,
+              "label": "seqscan Emp",
+              "page_reads": 2,
+              "page_writes": 0,
+              "tuples_out": 4
+            }
+          ],
+          "peak_pinned_pages": 2,
+          "remaining_pinned_pages": 0,
+          "totals": {
+            "comparisons": 4,
+            "page_reads": 2,
+            "page_writes": 0,
+            "tuples_out": 2
+          },
+          "temporary_files_after": 0,
+          "status": "measured"
+        }
+      },
+      {
+        "rule": 5,
+        "description": "push grouping-key SELECT below GROUP BY",
+        "all_enabled_plan_matches_production": true,
+        "disabled_plan_changes": true,
+        "output_bag_preserved": true,
+        "disabled_matches_postgresql": true,
+        "with_rule_page_io": 2,
+        "without_rule_page_io": 2,
+        "with_rule": {
+          "disk_reads": 2,
+          "disk_writes": 0,
+          "initial_sort_runs": 1,
+          "materialized_merge_calls": 0,
+          "nodes": [
+            {
+              "comparisons": 2,
+              "depth": 0,
+              "estimated_rows": 2,
+              "label": "group_by",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 1
+            },
+            {
+              "comparisons": 4,
+              "depth": 1,
+              "estimated_rows": 2,
+              "label": "filter",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 2
+            },
+            {
+              "comparisons": 0,
+              "depth": 2,
+              "estimated_rows": 4,
+              "label": "project",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 4
+            },
+            {
+              "comparisons": 0,
+              "depth": 3,
+              "estimated_rows": 4,
+              "label": "seqscan Emp",
+              "page_reads": 2,
+              "page_writes": 0,
+              "tuples_out": 4
+            }
+          ],
+          "peak_pinned_pages": 3,
+          "remaining_pinned_pages": 0,
+          "totals": {
+            "comparisons": 6,
+            "page_reads": 2,
+            "page_writes": 0,
+            "tuples_out": 1
+          },
+          "temporary_files_after": 0,
+          "status": "measured"
+        },
+        "without_rule": {
+          "disk_reads": 2,
+          "disk_writes": 0,
+          "initial_sort_runs": 1,
+          "materialized_merge_calls": 0,
+          "nodes": [
+            {
+              "comparisons": 2,
+              "depth": 0,
+              "estimated_rows": 2,
+              "label": "filter",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 1
+            },
+            {
+              "comparisons": 6,
+              "depth": 1,
+              "estimated_rows": 2,
+              "label": "group_by",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 2
+            },
+            {
+              "comparisons": 0,
+              "depth": 2,
+              "estimated_rows": 4,
+              "label": "project",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 4
+            },
+            {
+              "comparisons": 0,
+              "depth": 3,
+              "estimated_rows": 4,
+              "label": "seqscan Emp",
+              "page_reads": 2,
+              "page_writes": 0,
+              "tuples_out": 4
+            }
+          ],
+          "peak_pinned_pages": 3,
+          "remaining_pinned_pages": 0,
+          "totals": {
+            "comparisons": 8,
+            "page_reads": 2,
+            "page_writes": 0,
+            "tuples_out": 1
+          },
+          "temporary_files_after": 0,
+          "status": "measured"
+        }
+      },
+      {
+        "rule": 6,
+        "description": "push projections toward scans",
+        "all_enabled_plan_matches_production": true,
+        "disabled_plan_changes": true,
+        "output_bag_preserved": true,
+        "disabled_matches_postgresql": true,
+        "with_rule_page_io": 2,
+        "without_rule_page_io": 2,
+        "with_rule": {
+          "disk_reads": 2,
+          "disk_writes": 0,
+          "initial_sort_runs": 0,
+          "materialized_merge_calls": 0,
+          "nodes": [
+            {
+              "comparisons": 0,
+              "depth": 0,
+              "estimated_rows": 2,
+              "label": "project",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 2
+            },
+            {
+              "comparisons": 0,
+              "depth": 1,
+              "estimated_rows": 2,
+              "label": "rename",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 2
+            },
+            {
+              "comparisons": 4,
+              "depth": 2,
+              "estimated_rows": 2,
+              "label": "filter",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 2
+            },
+            {
+              "comparisons": 0,
+              "depth": 3,
+              "estimated_rows": 4,
+              "label": "project",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 4
+            },
+            {
+              "comparisons": 0,
+              "depth": 4,
+              "estimated_rows": 4,
+              "label": "seqscan Emp",
+              "page_reads": 2,
+              "page_writes": 0,
+              "tuples_out": 4
+            }
+          ],
+          "peak_pinned_pages": 2,
+          "remaining_pinned_pages": 0,
+          "totals": {
+            "comparisons": 4,
+            "page_reads": 2,
+            "page_writes": 0,
+            "tuples_out": 2
+          },
+          "temporary_files_after": 0,
+          "status": "measured"
+        },
+        "without_rule": {
+          "disk_reads": 2,
+          "disk_writes": 0,
+          "initial_sort_runs": 0,
+          "materialized_merge_calls": 0,
+          "nodes": [
+            {
+              "comparisons": 0,
+              "depth": 0,
+              "estimated_rows": 2,
+              "label": "project",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 2
+            },
+            {
+              "comparisons": 0,
+              "depth": 1,
+              "estimated_rows": 2,
+              "label": "rename",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 2
+            },
+            {
+              "comparisons": 4,
+              "depth": 2,
+              "estimated_rows": 2,
+              "label": "filter",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 2
+            },
+            {
+              "comparisons": 0,
+              "depth": 3,
+              "estimated_rows": 4,
+              "label": "seqscan Emp",
+              "page_reads": 2,
+              "page_writes": 0,
+              "tuples_out": 4
+            }
+          ],
+          "peak_pinned_pages": 2,
+          "remaining_pinned_pages": 0,
+          "totals": {
+            "comparisons": 4,
+            "page_reads": 2,
+            "page_writes": 0,
+            "tuples_out": 2
+          },
+          "temporary_files_after": 0,
+          "status": "measured"
+        }
+      },
+      {
+        "rule": 7,
+        "description": "remove no-op projections and collapse adjacent selections/projections",
+        "all_enabled_plan_matches_production": true,
+        "disabled_plan_changes": true,
+        "output_bag_preserved": true,
+        "disabled_matches_postgresql": true,
+        "with_rule_page_io": 2,
+        "without_rule_page_io": 2,
+        "with_rule": {
+          "disk_reads": 2,
+          "disk_writes": 0,
+          "initial_sort_runs": 0,
+          "materialized_merge_calls": 0,
+          "nodes": [
+            {
+              "comparisons": 4,
+              "depth": 0,
+              "estimated_rows": 3,
+              "label": "filter",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 2
+            },
+            {
+              "comparisons": 0,
+              "depth": 1,
+              "estimated_rows": 4,
+              "label": "seqscan Emp",
+              "page_reads": 2,
+              "page_writes": 0,
+              "tuples_out": 4
+            }
+          ],
+          "peak_pinned_pages": 2,
+          "remaining_pinned_pages": 0,
+          "totals": {
+            "comparisons": 4,
+            "page_reads": 2,
+            "page_writes": 0,
+            "tuples_out": 2
+          },
+          "temporary_files_after": 0,
+          "status": "measured"
+        },
+        "without_rule": {
+          "disk_reads": 2,
+          "disk_writes": 0,
+          "initial_sort_runs": 0,
+          "materialized_merge_calls": 0,
+          "nodes": [
+            {
+              "comparisons": 0,
+              "depth": 0,
+              "estimated_rows": 3,
+              "label": "project",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 2
+            },
+            {
+              "comparisons": 3,
+              "depth": 1,
+              "estimated_rows": 3,
+              "label": "filter",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 2
+            },
+            {
+              "comparisons": 4,
+              "depth": 2,
+              "estimated_rows": 3,
+              "label": "filter",
+              "page_reads": 0,
+              "page_writes": 0,
+              "tuples_out": 3
+            },
+            {
+              "comparisons": 0,
+              "depth": 3,
+              "estimated_rows": 4,
+              "label": "seqscan Emp",
+              "page_reads": 2,
+              "page_writes": 0,
+              "tuples_out": 4
+            }
+          ],
+          "peak_pinned_pages": 2,
+          "remaining_pinned_pages": 0,
+          "totals": {
+            "comparisons": 7,
+            "page_reads": 2,
+            "page_writes": 0,
+            "tuples_out": 2
+          },
+          "temporary_files_after": 0,
+          "status": "measured"
+        }
+      }
+    ],
+    "postgresql_version": "PostgreSQL 18.6 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 16.2.1 20260810, 64-bit",
+    "postgresql_query_wrapper_checked": true,
+    "production_sources_unchanged": true,
+    "unexpected_postgresql_mismatches": [],
+    "controls_validated": true,
+    "source_sha256": {
+      "lib/algebra/src/operators/distinct_operator.cc": "059147ac615eb991492afdcfeae24f87f47a1c5db377ff4aebce3bb76889b135",
+      "lib/algebra/src/operators/except_operator.cc": "8056934492b6b2cb22bb285ff2ece6dfdfaf6ce367823fcef611a88f56b3e673",
+      "lib/algebra/src/operators/filter_operator.cc": "a9639338807c85cec24b4a21ba2bbf23af2a955a930a617bc5e5f5fc1cb6efed",
+      "lib/algebra/src/operators/groupby_operator.cc": "7520e2c0c89bc267f01bdd1eb3ccd2381e71a3c7ea7b370b2d65fe34951c82a2",
+      "lib/algebra/src/operators/hash_distinct_operator.cc": "4931ba47106b08a3e49950717bdb5b6f0419d66e50f1c41313b15e634af42e23",
+      "lib/algebra/src/operators/hash_groupby_operator.cc": "fab1694a46e9cc3cc85ddf9ec42dadf44f98f455a1f5d95bb384c0ac2a554b60",
+      "lib/algebra/src/operators/hash_join_operator.cc": "5f01d038b66da7b5f6138f2bd5ea61bda401d9ae9112fc70d6dad512599a312d",
+      "lib/algebra/src/operators/intersect_operator.cc": "7d04dc7976c650cc774d949db5b78cbddfef3199dd7d5f77ece0a00519cb3bc0",
+      "lib/algebra/src/operators/join_inputs.cc": "b269afd241aecb3bba554ab56dbcc98d112267267da56cfc0c38e6bd6a5bbda2",
+      "lib/algebra/src/operators/join_operator.cc": "62ebec136b6095976be6c20757ee74fc96d4ad3c20332d3cc2377d0eaa5caba5",
+      "lib/algebra/src/operators/limit_operator.cc": "adb3e0bff2273ac21e44c34a6f4cf4c4eb138e638b8978dacdc41542e50c9a66",
+      "lib/algebra/src/operators/projection_operator.cc": "e3e69854f29de6a0398e210a931d5b1e0526e7a4628e77ed73d00941efcb68cd",
+      "lib/algebra/src/operators/sequential_operator.cc": "54ca9a833b8c6e7eb4ec13362216da1e8f43fe410f80b49206da0e2fa6f64ea1",
+      "lib/algebra/src/operators/sort_distinct_operator.cc": "8fcfb9dcbe053f401a5dfb74423c25d864ee9f35c17f5ab6c45c813cd6cad284",
+      "lib/algebra/src/operators/sort_groupby_operator.cc": "b1e37a6a60a4afc81076bbd69251679f14a7e7584ae105458d02e3846c3e2291",
+      "lib/algebra/src/operators/sort_merge_join_operator.cc": "e59fab34b3d1a73853a886223d227daaa57476ad7f38d04abee15525bcfb7025",
+      "lib/algebra/src/operators/sort_operator.cc": "eeded4e8cba0ab98e80bd6af860180fc29311fa5c8ded6b5165aafab2fb8baa4",
+      "lib/algebra/src/operators/unified_operator.cc": "6d06a66784425323484e5a8b977ccda5570a4f4a5871e8832acb52fb964ed783",
+      "lib/algebra/src/operators/union_operator.cc": "25d8a7f91517f01f0ac9adafdfe9ac765b53b0673b42ae14803b693573801e6d",
+      "lib/algebra/src/schema.cc": "704c89e7bbea21c0528c3506c855f770813ae5e65a26dba22b35d6b84415997c",
+      "lib/algebra/src/switcher.cc": "4dbf6f7bb6b4a4add274e577561f79d5099901a72c75d7a5d2ea35e3b9e42b41",
+      "lib/algebra/src/tuple.cc": "91a773dcc55723cbf34857b895013bb07666c82d85a4517a2abdd74eb563a9ff",
+      "lib/optimizer/src/cost_model.cc": "cbab4b0ceeeb78c30298988f5a9727763bcd3515098f3e46c9e897f30deb7e35",
+      "lib/optimizer/src/estimator.cc": "7138041d05f87c8d181790d276a17d6de0905fb6e83b763ea704792026041d83",
+      "lib/optimizer/src/optimizer.cc": "c1c69ac64d912cc2275541acecd9c63f42e7844c63a74dd61b3190e5b8f01a95",
+      "lib/optimizer/src/statistics.cc": "c3b7c1ed39247434bf4a00553901867811f1ca8df6ed4aac6304b41f9925a1bf",
+      "lib/optimizer/src/statistics_collector.cc": "9b9a6020465f261e4e8deda55c78783dec34006c232972a704568fcc9ffcaab1",
+      "lib/query/src/diagnostic.cc": "948cd274af2475d394ae15b3f1f2576b38372dac637425f881ae5753cc88f640",
+      "lib/query/src/executor.cc": "1a12a1a5016bd8cce4ccdde489e54a61d51abdf7ff52e1835e43bc8aab19bfd9",
+      "lib/query/src/lexer.cc": "47ac01dd8aa751b1605b2441c0585ceb82ba4c561578a800f112f560a93ea092",
+      "lib/query/src/parser.cc": "2d21e6d7b9bf911aebd9904e86213ae1395b7f5d3901498b0c6ca89e456acb39",
+      "lib/query/src/semantic_analyzer.cc": "4ee97bb9f80662621d0420a27a88f16ae8662e5c08771bb198b65af2cc3ba048",
+      "lib/query/src/translator.cc": "945a9dcb9eea5a0ef52e588da734faab7ae29bcbbd3adbb6522a51bedb5d9c7f",
+      "lib/storage/src/buffer_pool.cc": "62aae4ebed1f83588439998a65fafb5ffb9ec914dc334cb3e09f8e563386c23a",
+      "lib/storage/src/catalog.cc": "bb36a1b61dccc35651693b57fe5cab2af0182eb206cc31500503e01fdde92a96",
+      "lib/storage/src/disk_manager.cc": "cd28825b33559e6348b600c02911f98009496c08f0ae7fe735f91140940fea0f",
+      "lib/storage/src/heap_file.cc": "f3cf25bcd9b36677beead5ad2b5ad9adfe0ac1ce43ad1f59938de623ef08d497",
+      "lib/storage/src/heap_scan.cc": "3a7f594cbea3f0224481f6e859b3ed0fe3ebead2661f33677e798d036e74a186",
+      "lib/storage/src/help_me_god.cc": "d7fb4ed05ffd70833cd535087b62ca86a8767702a9004b0d905de075fa9675b0",
+      "lib/storage/src/record_view.cc": "a4a6aeb4f43139b87943405f0629fb78b6a1ac7722a185770f2e5f6d487045cf",
+      "lib/storage/src/temp_file.cc": "5f70d0177f955c03ed4906049033b755bcf5715d82edf1bb45ae7e9b7052670e"
+    }
+  }
+}

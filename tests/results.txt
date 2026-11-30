@@ -1,0 +1,359 @@
+test_avg_is_four_decimal_text (cli_test.ExecutionTests.test_avg_is_four_decimal_text)
+AVG uses VARCHAR(16), including four digits after the decimal point. ... ok
+test_cleanup_after_callback_failure (cli_test.ExecutionTests.test_cleanup_after_callback_failure)
+M2 §1.1: failed execution releases buffers and temporary files. ... ok
+test_distinct_both_modes (cli_test.ExecutionTests.test_distinct_both_modes)
+M2 §2.4: full-row duplicates removed by either implementation. ... ok
+test_duplicate_runs_over_budget_hash_overflow_and_large_output (cli_test.ExecutionTests.test_duplicate_runs_over_budget_hash_overflow_and_large_output)
+M2 §§2.8-9,6: duplicate run exceeds B, overflow, output larger than inputs. ... ok
+test_empty_inputs_through_every_operator (cli_test.ExecutionTests.test_empty_inputs_through_every_operator)
+M2 §§2.6,6: every operator and both modes handle empty input. ... ok
+test_execution_counters_are_repeatable (cli_test.ExecutionTests.test_execution_counters_are_repeatable)
+Project §1.4/M2 §1.2: same data, plan and B produce identical counts. ... ok
+test_grouping_both_modes_all_aggregates_and_global (cli_test.ExecutionTests.test_grouping_both_modes_all_aggregates_and_global)
+M2 §2.6: COUNT/SUM/AVG/MIN/MAX, grouped and zero-key groups. ... ok
+test_inequality_join (cli_test.ExecutionTests.test_inequality_join)
+M2 §2.7: BNL accepts non-equality conditions. ... ok
+test_invalid_plan_errors_before_execution (cli_test.ExecutionTests.test_invalid_plan_errors_before_execution)
+M2 §4: malformed JSON, node/field/value errors, unknown names, types. ... ok
+test_pipeline_bag_projection_filter_counts_order_limit (cli_test.ExecutionTests.test_pipeline_bag_projection_filter_counts_order_limit)
+M2 §§2.1-3,2.10: bag projection, condition count, sort keys, early LIMIT. ... ok
+test_set_operators_names_types_and_bags (cli_test.ExecutionTests.test_set_operators_names_types_and_bags)
+M2 §2.10: concatenate bags; UNION/INTERSECT/EXCEPT deduplicate; left names. ... ok
+test_spilling_unary_and_set_operators_at_four_frames (cli_test.ExecutionTests.test_spilling_unary_and_set_operators_at_four_frames)
+M2 §§1.2,2.4-6,2.10: >=20B input, bounded pins, full results and cleanup. ... ok
+test_structured_predicate_plan (cli_test.ExecutionTests.test_structured_predicate_plan)
+Physical plans use structured JSON conditions. ... ok
+test_three_joins_duplicate_keys_schema_and_comparisons (cli_test.ExecutionTests.test_three_joins_duplicate_keys_schema_and_comparisons)
+M2 §§2.7-9,6: four duplicate matches, same bag/schema; BNL compares every pair. ... ok
+test_cost_formulas_and_default_selectivities (cli_test.OptimizerTests.test_cost_formulas_and_default_selectivities)
+M4 §§2,4,5.1: formula arithmetic and documented DP extension costs. ... ok
+test_dp_up_to_six_relations_and_full_four_relation_table (cli_test.OptimizerTests.test_dp_up_to_six_relations_and_full_four_relation_table)
+M4 §5: left-deep DP, every subset printed, executable winner. ... ok
+test_large_analyze_uses_external_sort_and_cleans_up (cli_test.OptimizerTests.test_large_analyze_uses_external_sort_and_cleans_up)
+M4 §1: ANALYZE cannot retain a large column in an unbounded list. ... ok
+test_missing_statistics_explain_and_physical_contract (cli_test.OptimizerTests.test_missing_statistics_explain_and_physical_contract)
+M4 §§6,8: defaults, per-node estimates/costs and unedited M2 input. ... ok
+test_rewrite_example_and_comma_join_equivalence (cli_test.OptimizerTests.test_rewrite_example_and_comma_join_equivalence)
+M4 §3 example and §8: push filters/projections; equivalent join syntax. ... ok
+test_rewrite_preconditions_rename_union_grouping_and_required_columns (cli_test.OptimizerTests.test_rewrite_preconditions_rename_union_grouping_and_required_columns)
+M4 §3 all seven rules: correctness and pushdown barriers. ... ok
+test_statistics_exact_histograms_persistence_idempotence (cli_test.OptimizerTests.test_statistics_exact_histograms_persistence_idempotence)
+M4 §1,8: exact rows/pages/width/NDV/bounds, buckets and stable ANALYZE. ... ok
+test_01_self_join_renames (cli_test.SQLTests.test_01_self_join_renames) ... ok
+test_02_star_three_shared_names (cli_test.SQLTests.test_02_star_three_shared_names) ... ok
+test_03_ambiguous_name (cli_test.SQLTests.test_03_ambiguous_name) ... ok
+test_04_union_versus_all (cli_test.SQLTests.test_04_union_versus_all) ... ok
+test_05_where_and_having_positions (cli_test.SQLTests.test_05_where_and_having_positions) ... ok
+test_06_non_grouped_column (cli_test.SQLTests.test_06_non_grouped_column) ... ok
+test_07_aggregate_in_where (cli_test.SQLTests.test_07_aggregate_in_where) ... ok
+test_08_subquery_alias_join (cli_test.SQLTests.test_08_subquery_alias_join) ... ok
+test_09_order_by_hidden_column (cli_test.SQLTests.test_09_order_by_hidden_column) ... ok
+test_10_comparison_type_error (cli_test.SQLTests.test_10_comparison_type_error) ... ok
+test_11_unknown_table_and_column (cli_test.SQLTests.test_11_unknown_table_and_column) ... ok
+test_12_duplicate_alias (cli_test.SQLTests.test_12_duplicate_alias) ... ok
+test_13_count_without_group_by_empty_and_nonempty (cli_test.SQLTests.test_13_count_without_group_by_empty_and_nonempty) ... ok
+test_14_set_schema_error (cli_test.SQLTests.test_14_set_schema_error) ... ok
+test_15_four_table_forms_preserve_predicate_positions (cli_test.SQLTests.test_15_four_table_forms_preserve_predicate_positions) ... ok
+test_bags_distinct_grouping_and_fully_resolved_plans (cli_test.SQLTests.test_bags_distinct_grouping_and_fully_resolved_plans)
+M3 §§3-5: projection bags, explicit DISTINCT, no redundant group DISTINCT. ... ok
+test_canonical_plans_with_structured_conditions (cli_test.SQLTests.test_canonical_plans_with_structured_conditions)
+Check complete logical plan shapes using the project's JSON format. ... ok
+test_grammar_lexical_precedence_associativity_and_diagnostics (cli_test.SQLTests.test_grammar_lexical_precedence_associativity_and_diagnostics)
+M3 §§1,2,6: hand-written lexical rules and grammar decisions. ... ok
+test_buffer_pinning_dirty_flush_errors (cli_test.StorageTests.test_buffer_pinning_dirty_flush_errors)
+M1 §5,9: both policies, pinned eviction, double unpin, dirty flush. ... ok
+test_csv_errors_stop_at_line_and_column (cli_test.StorageTests.test_csv_errors_stop_at_line_and_column)
+M1 §§6,9: invalid INT/overlong VARCHAR stop loading with context. ... ok
+test_csv_schema_persistence_layout_and_record_encoding (cli_test.StorageTests.test_csv_schema_persistence_layout_and_record_encoding)
+M1 §§1,2,6,7: CSV quoting, catalog restart, raw byte/layout contract. ... ok
+test_disk_page_io (cli_test.StorageTests.test_disk_page_io)
+M1 §1: fixed-page access, bounds, round trip, exact I/O counts. ... ok
+test_heap_delete_all_and_catalog_counts (cli_test.StorageTests.test_heap_delete_all_and_catalog_counts)
+M1 §4,6,10: get/delete/dead RID, live counts, empty deleted heap. ... ok
+test_new_page_is_pinned_on_fetch (cli_test.StorageTests.test_new_page_is_pinned_on_fetch)
+Selected API: new_page returns an ID; fetch pins its zero-filled, dirty page. ... ok
+test_oversized_record_error_names_table_and_row (cli_test.StorageTests.test_oversized_record_error_names_table_and_row)
+M1 §9: record overflow diagnostics, not only field-width errors. ... ok
+test_page_bytes_and_slots (cli_test.StorageTests.test_page_bytes_and_slots)
+M1 §§2,3: layout example, stable/dead slots, capacity, record bound. ... ok
+test_reference_policy_trace_and_determinism (cli_test.StorageTests.test_reference_policy_trace_and_determinism)
+M1 §5.3,7,10: published trace and repeatable required JSON fields. ... ok
+test_scan_larger_than_twenty_b_has_two_pin_bound (cli_test.StorageTests.test_scan_larger_than_twenty_b_has_two_pin_bound)
+M1 §10: stream a >20B-page heap with at most two pins. ... ok
+test_integrated_query_subset (shell_test.ShellTests.test_integrated_query_subset)
+SELECT DISTINCT, aggregates/HAVING, joins/subqueries, sets and LIMIT. ... ok
+test_load_csv_quoted_path_and_field_errors (shell_test.ShellTests.test_load_csv_quoted_path_and_field_errors)
+LOAD command, headerless CSV, quoted commas, line/column errors. ... ok
+test_multiline_quotes_comments_and_redirected_errors (shell_test.ShellTests.test_multiline_quotes_comments_and_redirected_errors)
+A usable SQL prompt splits statements without splitting strings/comments. ... ok
+test_real_terminal_prompt_and_quit (shell_test.ShellTests.test_real_terminal_prompt_and_quit)
+PROJECT_SPEC §6: an interactive binary, not only redirected scripts. ... ok
+test_saved_tables_statistics_and_restart (shell_test.ShellTests.test_saved_tables_statistics_and_restart)
+Integration uses persistent catalog/storage/statistics across processes. ... ok
+test_sql_commands_and_execution_measurements (shell_test.ShellTests.test_sql_commands_and_execution_measurements)
+CREATE/INSERT/SELECT, ANALYZE, EXPLAIN, EXPLAIN ANALYZE, SET frames. ... ok
+
+----------------------------------------------------------------------
+Ran 55 tests in 2.787s
+
+OK
+
+--- Existing Bonus 1 suite ---
+make: Entering directory '/home/jacksonlafrance/Reborn/vql/Relasaurus'
+
+[TEST 1] compact select
+query: select{x1=3}(R);
+tokens: select { x1="x1" = 3 } ( R="R" ) ; <eof>
+tree:
+Select(x1 = 3)
+  Relation(R)
+PASS
+
+[TEST 2] whitespace is ignored
+query: select{ x1 = 3 }(R);
+tokens: select { x1="x1" = 3 } ( R="R" ) ; <eof>
+tree:
+Select(x1 = 3)
+  Relation(R)
+PASS
+
+[TEST 3] >= is one token
+query: select{Age>=30}(R);
+tokens: select { Age="Age" >= 30 } ( R="R" ) ; <eof>
+tree:
+Select(Age >= 30)
+  Relation(R)
+PASS
+
+[TEST 4] > and -30 are separate
+query: select{Age>-30}(R);
+tokens: select { Age="Age" > -30 } ( R="R" ) ; <eof>
+tree:
+Select(Age > -30)
+  Relation(R)
+PASS
+
+[TEST 5] parenthesis inside string
+query: select{Name='Bob)'}(R);
+tokens: select { Name="Name" = 'Bob)'="Bob)" } ( R="R" ) ; <eof>
+tree:
+Select(Name = 'Bob)')
+  Relation(R)
+PASS
+
+[TEST 6] comma inside string
+query: select{Name='a,b'}(R);
+tokens: select { Name="Name" = 'a,b'="a,b" } ( R="R" ) ; <eof>
+tree:
+Select(Name = 'a,b')
+  Relation(R)
+PASS
+
+[TEST 7] doubled quote
+query: select{Name='O''Brien'}(R);
+tokens: select { Name="Name" = 'O''Brien'="O'Brien" } ( R="R" ) ; <eof>
+tree:
+Select(Name = 'O'Brien')
+  Relation(R)
+PASS
+
+[TEST 8] union can be an attribute
+query: select{union=3}(R);
+tokens: select { union="union" = 3 } ( R="R" ) ; <eof>
+tree:
+Select(union = 3)
+  Relation(R)
+PASS
+
+[TEST 9] unterminated string
+lexical error at 1:13: Don't string me along like this now...!
+PASS
+
+[TEST 10] union/minus grouping
+query: A+B-C;
+tokens: A="A" + B="B" - C="C" ; <eof>
+tree:
+Minus
+  Union
+    Relation(A)
+    Relation(B)
+  Relation(C)
+PASS
+
+[TEST 11] minus is left associative
+query: A-B-C;
+tokens: A="A" - B="B" - C="C" ; <eof>
+tree:
+Minus
+  Minus
+    Relation(A)
+    Relation(B)
+  Relation(C)
+result:
+A
+ID	
+query: A-(B-C);
+tokens: A="A" - ( B="B" - C="C" ) ; <eof>
+tree:
+Minus
+  Relation(A)
+  Minus
+    Relation(B)
+    Relation(C)
+result:
+A
+ID	
+1	
+PASS
+
+[TEST 12] not/and/or precedence
+query: select{!(a=1&&b=2)||c>3}(R);
+tokens: select { ! ( a="a" = 1 && b="b" = 2 ) || c="c" > 3 } ( R="R" ) ; <eof>
+tree:
+Select((!((a = 1 && b = 2)) || c > 3))
+  Relation(R)
+PASS
+
+[TEST 13] and binds before or
+query: select{a=1&&b=2||c=3}(R);
+tokens: select { a="a" = 1 && b="b" = 2 || c="c" = 3 } ( R="R" ) ; <eof>
+tree:
+Select(((a = 1 && b = 2) || c = 3))
+  Relation(R)
+PASS
+
+[TEST 14] three nested operations
+query: project{Name}(select{Age>30}(select{DID='D1'}(Employees)));
+tokens: project { Name="Name" } ( select { Age="Age" > 30 } ( select { DID="DID" = 'D1'="D1" } ( Employees="Employees" ) ) ) ; <eof>
+tree:
+Project(Name)
+  Select(Age > 30)
+    Select(DID = 'D1')
+      Relation(Employees)
+result:
+Employees
+Name	
+Ann	
+PASS
+
+[TEST 15] parentheses override grouping
+query: (A+B)-(C&D);
+tokens: ( A="A" + B="B" ) - ( C="C" & D="D" ) ; <eof>
+tree:
+Minus
+  Union
+    Relation(A)
+    Relation(B)
+  Intersect
+    Relation(C)
+    Relation(D)
+PASS
+
+[TEST 16] missing parenthesis
+query: select{Age>30}(R;
+syntax error at 1:17: Expected ')' after expression!!
+PASS
+
+[TEST 17] empty projection
+query: project{}(R);
+syntax error at 1:9: Expected an attribute!!
+PASS
+
+[TEST 18] compare two columns
+query: select{A=B}(R);
+tokens: select { A="A" = B="B" } ( R="R" ) ; <eof>
+tree:
+Select(A = B)
+  Relation(R)
+result:
+R
+A	B	
+1	1	
+PASS
+
+[TEST 19] qualified join
+query: Emp@{Emp.DID=Dept.DID}Dept;
+tokens: Emp="Emp" @ { Emp="Emp" . DID="DID" = Dept="Dept" . DID="DID" } Dept="Dept" ; <eof>
+tree:
+Join(Emp.DID = Dept.DID)
+  Relation(Emp)
+  Relation(Dept)
+result:
+Emp JOIN Dept
+Emp.EID	Emp.DID	Dept.DID	Dept.Name	
+1	D1	D1	Sales	
+PASS
+
+[TEST 20] renamed self join
+query: renameTable{E2}(Emp)@{Emp.MgrID=E2.EID}Emp;
+tokens: renameTable { E2="E2" } ( Emp="Emp" ) @ { Emp="Emp" . MgrID="MgrID" = E2="E2" . EID="EID" } Emp="Emp" ; <eof>
+tree:
+Join(Emp.MgrID = E2.EID)
+  RenameTable(E2)
+    Relation(Emp)
+  Relation(Emp)
+result:
+E2 JOIN Emp
+E2.EID	E2.MgrID	Emp.EID	Emp.MgrID	
+1	0	2	1	
+1	0	3	1	
+PASS
+
+[TEST 21] union schema error
+query: R+S;
+tokens: R="R" + S="S" ; <eof>
+tree:
+Union
+  Relation(R)
+  Relation(S)
+schema error: SCHEMA'S NOT COMPATIBLE
+PASS
+
+[TEST 22] comparison type error
+query: select{Age>'30'}(R);
+tokens: select { Age="Age" > '30'="30" } ( R="R" ) ; <eof>
+tree:
+Select(Age > '30')
+  Relation(R)
+type error: CANNOT COMPARE NUMBER TO A STRING
+PASS
+
+[TEST 23] projection removes duplicates
+query: project{DID}(Employees);
+tokens: project { DID="DID" } ( Employees="Employees" ) ; <eof>
+tree:
+Project(DID)
+  Relation(Employees)
+result:
+Employees
+DID	
+D1	
+D2	
+PASS
+
+[TEST 24] duplicate projected attributes collapse
+query: project{Name,Name}(R);
+tokens: project { Name="Name" , Name="Name" } ( R="R" ) ; <eof>
+tree:
+Project(Name, Name)
+  Relation(R)
+result:
+R
+Name	
+Ann	
+PASS
+
+[TEST 25] empty result prints schema
+query: select{Age>100}(R);
+tokens: select { Age="Age" > 100 } ( R="R" ) ; <eof>
+tree:
+Select(Age > 100)
+  Relation(R)
+result:
+R
+Name	Age	
+PASS
+
+25 passed, 0 failed
+make: Leaving directory '/home/jacksonlafrance/Reborn/vql/Relasaurus'

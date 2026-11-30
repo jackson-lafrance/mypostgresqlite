@@ -1,7 +1,8 @@
 # MyPostgreSQLite
 
-A diskbacked SQL query engine. The interactive shell connects the SQL front end,
-optimizer, execution engine, and storage engine.
+VIDEO COMING TONIGHT!!!
+
+ULTIMATE SQL query engine
 
 ## Build and run
 
@@ -52,3 +53,28 @@ Any command error makes that run return status 1 but if you have later commands 
 Incomplete commands at EOF are errors
 
 ## Tests and standalone tools
+
+The build creates four standalone tools as well as the shell:
+
+```sh
+./build/storage create-table --db ./db --name R --schema 'a:INT,b:VARCHAR(20)'
+./build/storage load --db ./db --table R --file data/r.csv
+./build/storage scan --db ./db --table R --frames 8 --json
+./build/storage layout --db ./db --table R --page 1
+./build/storage trace --db ./db --file trace.txt --frames 16 --policy lru --json
+./build/sql parse --query 'SELECT * FROM R;' --explain
+./build/sql check --db ./db --file query.sql
+./build/sql compile --db ./db --file query.sql --json > logical.json
+./build/opt analyze --db ./db --table R --buckets 20
+./build/opt plan --db ./db --logical logical.json --frames 32 --json > physical.json
+./build/opt explain --db ./db --logical logical.json --frames 32
+./build/opt dp-table --db ./db --logical logical.json --frames 32
+./build/exec run --db ./db --plan physical.json --frames 32 --json
+./build/exec trace --db ./db --plan physical.json --frames 32
+```
+
+run all the tests with
+
+```sh
+python3 tests/run_all.py
+```

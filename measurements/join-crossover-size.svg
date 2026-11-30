@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="390" viewBox="0 0 720 390">
+<rect width="720" height="390" fill="white"/>
+<path d="M70 30V330H690" fill="none" stroke="black"/>
+<text x="330" y="380">Data pages per input (B=4)</text>
+<text x="5" y="20">Page reads + writes</text>
+<polyline points="79.38,329.83 220.00,316.38 670.00,134.29" fill="none" stroke="#b33" stroke-width="2"/>
+<text x="80" y="355" fill="#b33">nested_loop_join</text>
+<circle cx="79.38" cy="329.83" r="3" fill="#b33"/>
+<text x="79.38" y="324.83" font-size="10">30</text>
+<circle cx="220.00" cy="316.38" r="3" fill="#b33"/>
+<text x="220.00" y="311.38" font-size="10">2370</text>
+<circle cx="670.00" cy="134.29" r="3" fill="#b33"/>
+<text x="670.00" y="129.29" font-size="10">34050</text>
+<polyline points="79.38,326.93 220.00,263.52 670.00,50.00" fill="none" stroke="#36a" stroke-width="2"/>
+<text x="280" y="355" fill="#36a">sort_merge_join</text>
+<circle cx="79.38" cy="326.93" r="3" fill="#36a"/>
+<text x="79.38" y="321.93" font-size="10">534</text>
+<circle cx="220.00" cy="263.52" r="3" fill="#36a"/>
+<text x="220.00" y="258.52" font-size="10">11566</text>
+<circle cx="670.00" cy="50.00" r="3" fill="#36a"/>
+<text x="670.00" y="45.00" font-size="10">48714</text>
+<polyline points="79.38,328.67 220.00,306.42 670.00,202.88" fill="none" stroke="#393" stroke-width="2"/>
+<text x="480" y="355" fill="#393">hash_join</text>
+<circle cx="79.38" cy="328.67" r="3" fill="#393"/>
+<text x="79.38" y="323.67" font-size="10">232</text>
+<circle cx="220.00" cy="306.42" r="3" fill="#393"/>
+<text x="220.00" y="301.42" font-size="10">4102</text>
+<circle cx="670.00" cy="202.88" r="3" fill="#393"/>
+<text x="670.00" y="197.88" font-size="10">22116</text>
+<text x="79.38" y="345" font-size="10">4</text>
+<text x="220.00" y="345" font-size="10">64</text>
+<text x="670.00" y="345" font-size="10">256</text>
+</svg>

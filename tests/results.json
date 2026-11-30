@@ -1,0 +1,235 @@
+{
+  "tests_run": 55,
+  "failure_events": 0,
+  "errors": 0,
+  "records": [
+    {
+      "test": "cli_test.ExecutionTests.test_avg_is_four_decimal_text",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.ExecutionTests.test_cleanup_after_callback_failure",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.ExecutionTests.test_distinct_both_modes",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.ExecutionTests.test_duplicate_runs_over_budget_hash_overflow_and_large_output",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.ExecutionTests.test_empty_inputs_through_every_operator",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.ExecutionTests.test_execution_counters_are_repeatable",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.ExecutionTests.test_grouping_both_modes_all_aggregates_and_global",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.ExecutionTests.test_inequality_join",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.ExecutionTests.test_invalid_plan_errors_before_execution",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.ExecutionTests.test_pipeline_bag_projection_filter_counts_order_limit",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.ExecutionTests.test_set_operators_names_types_and_bags",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.ExecutionTests.test_spilling_unary_and_set_operators_at_four_frames",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.ExecutionTests.test_structured_predicate_plan",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.ExecutionTests.test_three_joins_duplicate_keys_schema_and_comparisons",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.OptimizerTests.test_cost_formulas_and_default_selectivities",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.OptimizerTests.test_dp_up_to_six_relations_and_full_four_relation_table",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.OptimizerTests.test_large_analyze_uses_external_sort_and_cleans_up",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.OptimizerTests.test_missing_statistics_explain_and_physical_contract",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.OptimizerTests.test_rewrite_example_and_comma_join_equivalence",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.OptimizerTests.test_rewrite_preconditions_rename_union_grouping_and_required_columns",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.OptimizerTests.test_statistics_exact_histograms_persistence_idempotence",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.SQLTests.test_01_self_join_renames",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.SQLTests.test_02_star_three_shared_names",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.SQLTests.test_03_ambiguous_name",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.SQLTests.test_04_union_versus_all",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.SQLTests.test_05_where_and_having_positions",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.SQLTests.test_06_non_grouped_column",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.SQLTests.test_07_aggregate_in_where",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.SQLTests.test_08_subquery_alias_join",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.SQLTests.test_09_order_by_hidden_column",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.SQLTests.test_10_comparison_type_error",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.SQLTests.test_11_unknown_table_and_column",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.SQLTests.test_12_duplicate_alias",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.SQLTests.test_13_count_without_group_by_empty_and_nonempty",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.SQLTests.test_14_set_schema_error",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.SQLTests.test_15_four_table_forms_preserve_predicate_positions",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.SQLTests.test_bags_distinct_grouping_and_fully_resolved_plans",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.SQLTests.test_canonical_plans_with_structured_conditions",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.SQLTests.test_grammar_lexical_precedence_associativity_and_diagnostics",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.StorageTests.test_buffer_pinning_dirty_flush_errors",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.StorageTests.test_csv_errors_stop_at_line_and_column",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.StorageTests.test_csv_schema_persistence_layout_and_record_encoding",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.StorageTests.test_disk_page_io",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.StorageTests.test_heap_delete_all_and_catalog_counts",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.StorageTests.test_new_page_is_pinned_on_fetch",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.StorageTests.test_oversized_record_error_names_table_and_row",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.StorageTests.test_page_bytes_and_slots",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.StorageTests.test_reference_policy_trace_and_determinism",
+      "status": "passed"
+    },
+    {
+      "test": "cli_test.StorageTests.test_scan_larger_than_twenty_b_has_two_pin_bound",
+      "status": "passed"
+    },
+    {
+      "test": "shell_test.ShellTests.test_integrated_query_subset",
+      "status": "passed"
+    },
+    {
+      "test": "shell_test.ShellTests.test_load_csv_quoted_path_and_field_errors",
+      "status": "passed"
+    },
+    {
+      "test": "shell_test.ShellTests.test_multiline_quotes_comments_and_redirected_errors",
+      "status": "passed"
+    },
+    {
+      "test": "shell_test.ShellTests.test_real_terminal_prompt_and_quit",
+      "status": "passed"
+    },
+    {
+      "test": "shell_test.ShellTests.test_saved_tables_statistics_and_restart",
+      "status": "passed"
+    },
+    {
+      "test": "shell_test.ShellTests.test_sql_commands_and_execution_measurements",
+      "status": "passed"
+    }
+  ],
+  "legacy_25_cases_exit_code": 0,
+  "production_sources_unchanged_during_tests": true,
+  "external_requirements": [
+    "Five supplied M1 traces",
+    "Twenty supplied M4 queries and data",
+    "Hidden 25 integration queries, data and OpenStack PostgreSQL"
+  ],
+  "note": "Local suite results do not certify unavailable instructor workloads or total process memory."
+}
