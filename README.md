@@ -1,7 +1,5 @@
 # MyPostgreSQLite
 
-VIDEO COMING TONIGHT!!!
-
 ULTIMATE SQL query engine
 
 ## Build and run
